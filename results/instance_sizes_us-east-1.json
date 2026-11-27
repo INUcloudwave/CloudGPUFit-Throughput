@@ -1,0 +1,152 @@
+{
+  "_comment": "같은 GPU 1개에 vCPU·RAM 만 다른 크기. 성능은 perf_base 의 곡선을 그대로 쓴다 (팀 보고서 7.2절: g4dn xlarge~8xlarge 요청 시간 차이 ≤ 2.9%, vCPU 보정식 미적용). 가격·RAM 은 사용자가 채운다. null = 값 없음 (가격 null 인 크기는 후보가 아니다 — 0원으로 보지 않는다). 측정한 인스턴스의 RAM 은 _measured 에 적는다.",
+  "_source": "목록·vCPU 는 ../CloudGPUFit/orchestrator/instance_filter.py SUPPORTED_GPU_INSTANCES 에서 베껴 적었다 (2026-11-17, 명령서 17 §2.4). 측정한 인스턴스 자신은 넣지 않는다. g7e·gr6 는 이 저장소에서 측정하지 않은 패밀리라 perf_base 곡선이 없어 후보가 되지 않는다.",
+  "_measured": {
+    "g4dn.xlarge": {
+      "vcpu": 4,
+      "ram_gb": null
+    },
+    "g5.xlarge": {
+      "vcpu": 4,
+      "ram_gb": null
+    },
+    "g6.xlarge": {
+      "vcpu": 4,
+      "ram_gb": null
+    },
+    "g6e.xlarge": {
+      "vcpu": 4,
+      "ram_gb": null
+    },
+    "g7.2xlarge": {
+      "vcpu": 8,
+      "ram_gb": null
+    }
+  },
+  "g4dn.2xlarge": {
+    "perf_base": "g4dn.xlarge",
+    "vcpu": 8,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g4dn.4xlarge": {
+    "perf_base": "g4dn.xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g4dn.8xlarge": {
+    "perf_base": "g4dn.xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g4dn.16xlarge": {
+    "perf_base": "g4dn.xlarge",
+    "vcpu": 64,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g5.2xlarge": {
+    "perf_base": "g5.xlarge",
+    "vcpu": 8,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g5.4xlarge": {
+    "perf_base": "g5.xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g5.8xlarge": {
+    "perf_base": "g5.xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g5.16xlarge": {
+    "perf_base": "g5.xlarge",
+    "vcpu": 64,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6.2xlarge": {
+    "perf_base": "g6.xlarge",
+    "vcpu": 8,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6.4xlarge": {
+    "perf_base": "g6.xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6.8xlarge": {
+    "perf_base": "g6.xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6.16xlarge": {
+    "perf_base": "g6.xlarge",
+    "vcpu": 64,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6e.2xlarge": {
+    "perf_base": "g6e.xlarge",
+    "vcpu": 8,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6e.4xlarge": {
+    "perf_base": "g6e.xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6e.8xlarge": {
+    "perf_base": "g6e.xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g6e.16xlarge": {
+    "perf_base": "g6e.xlarge",
+    "vcpu": 64,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g7e.2xlarge": {
+    "perf_base": "g7e.2xlarge",
+    "vcpu": 8,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g7e.4xlarge": {
+    "perf_base": "g7e.2xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "g7e.8xlarge": {
+    "perf_base": "g7e.2xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "gr6.4xlarge": {
+    "perf_base": "gr6.4xlarge",
+    "vcpu": 16,
+    "ram_gb": null,
+    "usd_per_hour": null
+  },
+  "gr6.8xlarge": {
+    "perf_base": "gr6.4xlarge",
+    "vcpu": 32,
+    "ram_gb": null,
+    "usd_per_hour": null
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "g4dn.xlarge": {"usd_per_hour": 0.526, "region": "us-east-1"},
+  "g5.xlarge":   {"usd_per_hour": 1.006, "region": "us-east-1"},
+  "g6.xlarge":   {"usd_per_hour": 0.8048, "region": "us-east-1"}
+}

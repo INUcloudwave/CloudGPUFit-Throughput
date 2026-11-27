@@ -1,0 +1,13 @@
+instance,model,workload_type,batch_size,pipelining_gain_A_to_B,throttle_ratio_B_to_C,A_to_C,host_enqueue_raw_ms_pred,kernel_sum_ms_pred,predicted_e2e_ms_pred,decline,clock_ratio,temp_max_c,throttle_flags,power_ratio
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,1,1.0147891425989282,1.0032024622904594,1.0180389665608687,,,,,0.7830188679245284,48,sw_power_cap,1.0350000000000001
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,8,1.002213727530265,1.0009401854349902,1.0031559942796362,,,,False,0.5283018867924528,48,sw_power_cap,1.061
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,16,0.9976133904616824,1.0012364697597615,0.9988469092509215,,,,False,0.4811320754716981,48,sw_power_cap,1.0644285714285715
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,32,0.9990163337194139,1.0005980279206406,0.9996137733801539,,,,False,0.5094339622641509,48,sw_power_cap,1.014
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,64,0.9998886554408492,1.000721512961257,1.0006100880655637,,,,False,0.6037735849056604,48,sw_power_cap,1.0195714285714286
+g4dn.xlarge,google-bert/bert-base-uncased,text_encoder,128,1.0006473383587826,1.0006960683963761,1.0013438573469322,,,,True,0.6981132075471698,48,sw_power_cap,1.0407142857142857
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,1,1.030214174029561,1.002839798880593,1.0331397750877411,,,,,0.9191176470588235,83,sw_power_cap,0.9705555555555555
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,8,0.99702789543186,1.032036728865263,1.0289694077889142,,,,False,0.4485294117647059,83,sw_power_cap,1.0197222222222222
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,16,0.9988932349892403,1.0023923102914092,1.0012828975553238,,,,False,0.4264705882352941,82,sw_power_cap,1.0068055555555555
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,32,1.0008262817463283,1.0011433366576556,1.001970563122194,,,,False,0.41911764705882354,82,sw_power_cap,1.0197222222222222
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,64,0.9973742745509888,1.0054904207448039,1.0028502789583174,,,,True,0.39705882352941174,82,sw_power_cap,1.0190277777777779
+g6.xlarge,google-bert/bert-base-uncased,text_encoder,128,1.003215260884972,0.9983211159299635,1.0015309787646547,,,,False,0.3602941176470588,82,sw_power_cap,1.03625

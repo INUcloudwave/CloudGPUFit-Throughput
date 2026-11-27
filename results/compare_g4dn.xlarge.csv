@@ -1,0 +1,7 @@
+batch_size,measured_status,prediction_status,predicted_throughput_rps,measured_throughput_rps_single,throughput_error_pct,measured_throughput_rps_steady,pred_vs_steady_gap_pct,measured_throughput_rps_burst,pipelining_gain,throttle_ratio,predicted_median_ms,measured_median_ms,median_error_pct,predicted_p90_ms,measured_p90_ms,p90_error_pct,h2d_ratio,compute_ratio,d2h_ratio,host_schedule_scale,host_schedule_policy
+1,dry_run,error,,,,,,,,,,,,,,,,,,,
+8,dry_run,error,,,,,,,,,,,,,,,,,,,
+16,dry_run,error,,,,,,,,,,,,,,,,,,,
+32,dry_run,error,,,,,,,,,,,,,,,,,,,
+64,dry_run,error,,,,,,,,,,,,,,,,,,,
+128,dry_run,error,,,,,,,,,,,,,,,,,,,

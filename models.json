@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "batch_sizes": [1, 8, 16, 32, 64, 128],
+
+  "workload_types": {
+    "vision_cls":    {"product_supported": true},
+    "decoder_llm":   {"product_supported": true},
+    "text_encdec":   {"product_supported": true},
+    "text_encoder":  {"product_supported": false},
+    "audio_encoder": {"product_supported": true}
+  },
+
+  "models": [
+    {"id": "microsoft/resnet-18",           "workload_type": "vision_cls",    "role": "calibration", "params": {}, "note": "conv 다수, 호스트 오버헤드 높음"},
+    {"id": "microsoft/resnet-50",           "workload_type": "vision_cls",    "role": "holdout",     "params": {}},
+    {"id": "google/efficientnet-b0",        "workload_type": "vision_cls",    "role": "reuse_check", "params": {}},
+    {"id": "facebook/opt-125m",             "workload_type": "decoder_llm",   "role": "calibration", "params": {}, "note": "대형 GEMM, GPU 바운드"},
+    {"id": "facebook/opt-350m",             "workload_type": "decoder_llm",   "role": "holdout",     "params": {}},
+    {"id": "Qwen/Qwen2-1.5B",               "workload_type": "decoder_llm",   "role": "coverage",    "params": {}, "note": "큰 decoder LLM(1.5B) — GPU가 완전히 바쁜 영역의 k 확인. 팀원 예측기 학습·P90 보정 모델과 겹친다 (2026-11-01 추가)"},
+    {"id": "google-t5/t5-small",            "workload_type": "text_encdec",   "role": "coverage",    "params": {}},
+    {"id": "google-bert/bert-base-uncased", "workload_type": "text_encoder",  "role": "predictor_check", "params": {}, "param_grid": {"seq_len": [64, 128, 256, 512]}, "note": "2026-11-09: 제품은 text_encoder 를 거부하지만 예측기(predict_runtime)는 예측한다 — 실측해 예측기와 직접 대조, 제품에서 열 근거용. 입력 길이 4개(모델 한계 512). forward 안 .item() 2건(패딩 경고·SDPA 마스크 검사)은 GPU 실측에 포함, dry-run 에서만 우회"},
+    {"id": "facebook/wav2vec2-base-960h",   "workload_type": "audio_encoder", "role": "coverage",    "params": {}, "note": "D-12a: 제품 audio_encoder 지원(runtime_adapter SUPPORTED_WORKLOAD_TYPES)에 맞춰 보정 측정 대상에 포함"}
+  ],
+
+  "targets": [
+    {"instance": "g4dn.xlarge", "gpu": "T4",   "measure": true},
+    {"instance": "g5.xlarge",   "gpu": "A10G", "measure": true},
+    {"instance": "g6.xlarge",   "gpu": "L4",   "measure": true},
+    {"instance": "g6e.xlarge",  "gpu": "L40S", "measure": false}
+  ]
+}

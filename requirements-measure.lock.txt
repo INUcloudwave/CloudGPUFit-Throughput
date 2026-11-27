@@ -1,0 +1,15 @@
+# 측정 환경 lock (명령서 11 §5.1) — pip freeze 형식, 측정·분석에 쓰는 패키지만.
+#
+# D-11a 확정 (2026-10-29): 예측기 담당 팀원 환경 Python 3.11.11 / torch 2.6.0+cu124 / CUDA 12.4.
+#    measure/env_pin.json 과 함께 고친다. numpy/lightgbm 등은 아직 결정하지 않아 줄만 남겼다.
+#
+# 설치 (Colab 첫 셀 / AWS 인스턴스):
+#   pip install -r requirements-measure.lock.txt
+# CUDA 빌드용 인덱스는 아래 --extra-index-url 이 지정한다. cu124 휠은 CUDA 런타임을 포함하므로
+# 드라이버 525.60 이상이면 된다(`nvidia-smi` 의 Driver Version 확인). Python 은 3.11 환경에서 설치한다.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+transformers==4.45.1
+# numpy==<사용자 결정>
+# lightgbm==<사용자 결정>   (예측기 실행용 — 측정 인스턴스에는 불필요, 노트북 compare 용)
+matplotlib

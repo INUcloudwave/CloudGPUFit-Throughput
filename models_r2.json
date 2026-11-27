@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "_comment": "14-A 2라운드 카탈로그. 기존 models.json 은 1라운드 재현용이라 건드리지 않는다. mode=generate 는 decoder_llm·text_encdec 만 (common/catalog.py --check).",
+  "batch_sizes": [
+    1,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "workload_types": {
+    "vision_cls": {
+      "product_supported": true
+    },
+    "decoder_llm": {
+      "product_supported": true
+    },
+    "text_encdec": {
+      "product_supported": true
+    }
+  },
+  "models": [
+    {
+      "id": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "Qwen/Qwen2-1.5B",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      },
+      "note": "D-14g: 1라운드와 같은 모델 (사용자 결정 2026-11-14)"
+    },
+    {
+      "id": "openai-community/gpt2",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "openai-community/gpt2-medium",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "openai-community/gpt2-xl",
+      "workload_type": "decoder_llm",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "seq_len": 256,
+        "max_new_tokens": 128
+      },
+      "note": "OOM 경로 확인 대상 (§5)"
+    },
+    {
+      "id": "google-t5/t5-small",
+      "workload_type": "text_encdec",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "encoder_seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "encoder_seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "google-t5/t5-base",
+      "workload_type": "text_encdec",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "encoder_seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "encoder_seq_len": 256,
+        "max_new_tokens": 128
+      }
+    },
+    {
+      "id": "google-t5/t5-3b",
+      "workload_type": "text_encdec",
+      "role": "sweep",
+      "mode": "generate",
+      "params": {},
+      "param_grid": {
+        "encoder_seq_len": [
+          128,
+          256,
+          512
+        ],
+        "max_new_tokens": [
+          128,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "encoder_seq_len": 256,
+        "max_new_tokens": 128
+      },
+      "note": "OOM 경로 확인 대상(§5). T5-3B 는 호스트 fp32 초기화를 피하려 GPU fp16 직접 생성 (§3.5)"
+    },
+    {
+      "id": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "role": "sweep",
+      "mode": "forward",
+      "params": {},
+      "param_grid": {
+        "resolution": [
+          128,
+          224,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "resolution": 224
+      }
+    },
+    {
+      "id": "microsoft/resnet-50",
+      "workload_type": "vision_cls",
+      "role": "sweep",
+      "mode": "forward",
+      "params": {},
+      "param_grid": {
+        "resolution": [
+          128,
+          224,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "resolution": 224
+      }
+    },
+    {
+      "id": "google/mobilenet_v2_1.0_224",
+      "workload_type": "vision_cls",
+      "role": "sweep",
+      "mode": "forward",
+      "params": {},
+      "param_grid": {
+        "resolution": [
+          128,
+          224,
+          256,
+          512
+        ]
+      },
+      "sustained_at": {
+        "batch_size": 32,
+        "resolution": 224
+      }
+    },
+    {
+      "id": "google/vit-large-patch16-224",
+      "workload_type": "vision_cls",
+      "role": "sweep",
+      "mode": "forward",
+      "params": {},
+      "sustained_at": {
+        "batch_size": 32
+      },
+      "note": "224 고정 — vision_cls 트랩 D (위치 임베딩이 학습 해상도에 묶임)"
+    }
+  ],
+  "targets": [
+    {
+      "instance": "g4dn.xlarge",
+      "gpu": "T4",
+      "measure": true
+    },
+    {
+      "instance": "g5.xlarge",
+      "gpu": "A10G",
+      "measure": true
+    },
+    {
+      "instance": "g6.xlarge",
+      "gpu": "L4",
+      "measure": true
+    },
+    {
+      "instance": "g6e.xlarge",
+      "gpu": "L40S",
+      "measure": true
+    },
+    {
+      "instance": "gr6.4xlarge",
+      "gpu": "L4",
+      "measure": true
+    },
+    {
+      "instance": "g7.2xlarge",
+      "gpu": "RTX PRO 4500",
+      "measure": true
+    },
+    {
+      "instance": "g7e.2xlarge",
+      "gpu": "RTX PRO 6000",
+      "measure": true
+    }
+  ]
+}

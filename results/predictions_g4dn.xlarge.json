@@ -1,0 +1,83 @@
+{
+  "target": "g4dn.xlarge",
+  "entries": [
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 1,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 8,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 16,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 32,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 64,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "workload_type": "vision_cls",
+      "batch_size": 128,
+      "params": {},
+      "prediction": {
+        "status": "error",
+        "model": "microsoft/resnet-18",
+        "target_instance": "g4dn.xlarge",
+        "error_type": "RuntimeError",
+        "error": "Runtime manifest validation failed:\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/cache_model\\gemm_cache_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/conv1d_model\\conv1d_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\gemm_context_global_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/linear_context_model_deep_v2\\transformer_linear_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/memory_model\\memory_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/pointwise_model_v4\\pointwise_eager_median.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_90th.pkl\nMissing artifact: /Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/sdpa_model\\sdpa_eager_median.pkl"
+      }
+    }
+  ]
+}

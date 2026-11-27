@@ -1,0 +1,7 @@
+instance,model,workload_type,batch_size,pipelining_gain_A_to_B,throttle_ratio_B_to_C,A_to_C,host_enqueue_raw_ms_pred,kernel_sum_ms_pred,predicted_e2e_ms_pred,decline,clock_ratio,temp_max_c,throttle_flags,power_ratio
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,1,1.0115141603555473,1.0028279402593283,1.0143746619724974,,,,,1.0,44,,0.9747142857142858
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,8,0.9704505526378717,0.9996105423127765,0.9700726032100765,,,,False,0.660377358490566,44,sw_power_cap,1.0438571428571428
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,16,0.983595874709827,1.0008524193837498,0.984434310899206,,,,False,0.5943396226415094,44,sw_power_cap,1.0292857142857141
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,32,0.9921124611972498,1.0013841421927454,0.9934856859147415,,,,False,0.5471698113207547,45,sw_power_cap,1.018
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,64,0.9986319050748805,1.0008011406752844,0.9994319497136728,,,,False,0.5283018867924528,45,sw_power_cap,1.0452857142857144
+g4dn.xlarge,facebook/wav2vec2-base-960h,audio_encoder,128,0.9965453151632773,1.0005032452027058,0.9970468218124122,,,,False,0.5471698113207547,45,sw_power_cap,1.0277142857142856

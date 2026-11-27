@@ -1,0 +1,7 @@
+instance,model,workload_type,batch_size,pipelining_gain_A_to_B,throttle_ratio_B_to_C,A_to_C,host_enqueue_raw_ms_pred,kernel_sum_ms_pred,predicted_e2e_ms_pred
+colab-t4,microsoft/resnet-18,vision_cls,1,1.4759408213675735,1.1189115501988505,1.6514472324381566,,,
+colab-t4,microsoft/resnet-18,vision_cls,8,0.9778061627932415,0.9947955030380565,0.9727171735896145,,,
+colab-t4,microsoft/resnet-18,vision_cls,16,0.9999960425981719,0.9887534352421289,0.9887495223474767,,,
+colab-t4,microsoft/resnet-18,vision_cls,32,1.000473949764658,0.9942252143875954,0.9946964271939714,,,
+colab-t4,microsoft/resnet-18,vision_cls,64,0.9995444224464386,0.9949179392026147,0.9944646769218785,,,
+colab-t4,microsoft/resnet-18,vision_cls,128,0.9959371758919958,0.9974431869545375,0.9933907507282141,,,

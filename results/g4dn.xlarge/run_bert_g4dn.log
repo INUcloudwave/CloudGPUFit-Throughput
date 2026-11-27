@@ -1,0 +1,110 @@
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1590, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 32, 'power_draw_w': 31.16, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 0.29, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+burn-in: batch=128 82s temp 32->45C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=145.68025389058894
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=1179.874359321488
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=1563.127629756969
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=1591.5475758454863
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=1637.2987629541142
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=1641.5123161980896
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=145.3372313625941
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=1181.2019397577383
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=1561.981659776536
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=1591.0114924326704
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=1637.103301201394
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=1640.8003747146363
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=145.9701599267363
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=1181.2388999664415
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=1561.4557508494318
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=1590.3982653362218
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=1631.3906755827181
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=1636.8235289939807
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1545, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 47, 'power_draw_w': 33.31, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-64.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261109T135958Z-11af57)
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1590, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 45, 'power_draw_w': 33.41, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+burn-in: batch=128 63s temp 44->47C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=148.64388648944396
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=761.1753396096691
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=793.1107890689234
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=795.6516606545429
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=802.6967216692835
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=848.7428743083158
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=146.84217514437543
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=761.4384561428477
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=793.7448455963095
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=796.03451720816
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=798.0912812155342
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=845.9204961671019
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=147.8604560699901
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=760.3669648320933
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=794.6130580030148
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=795.1469741205376
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=800.8551478087059
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=848.4508695982755
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1560, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 46, 'power_draw_w': 31.04, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-128.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261109T142749Z-e3de2c)
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1590, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 44, 'power_draw_w': 33.21, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+burn-in: batch=128 65s temp 43->46C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=146.9839555547847
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=379.79089961693046
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=392.0828700456751
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=389.4662571434882
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=405.0826219866179
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=402.87579230396614
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=146.7300763145257
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=378.67025108864914
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=393.4859502849332
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=391.7051660930516
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=407.01482468175277
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=404.1266240438568
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=146.7693658276139
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=379.07822414615066
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=393.5610981092324
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=390.03787188324407
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=405.4128520430752
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=403.1625167660942
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1560, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 47, 'power_draw_w': 33.51, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.01, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-256.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261109T145435Z-ec5912)
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1590, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 45, 'power_draw_w': 33.39, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.01, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+burn-in: batch=128 62s temp 44->47C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=146.50309793971425
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=182.1791927510285
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=182.24325762023028
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=189.67354267662273
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=188.1475853246339
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=183.39407643638876
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=146.03772645006416
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=182.39392118227562
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=182.33629006931884
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=189.55128322603622
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=187.9722207733101
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=183.12741756058324
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=146.7348881292654
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=182.26435384859684
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=182.5341635464273
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=189.8624278900662
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=188.6046185346247
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=183.60417119585856
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'Tesla T4', 'gpu_count': 1, 'gpu_memory_total_mb': 15360, 'sm_clock_mhz': 1575, 'mem_clock_mhz': 5000, 'gpu_temperature_c': 47, 'power_draw_w': 37.81, 'power_limit_w': 70.0, 'instance_type': 'g4dn.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 93, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 96, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'device', 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': 'f0ff3f548fbe52addfa8345e3005a7ee86f415bf', 'harness_git_dirty': True, 'gpu_uuid': 'GPU-ffe71d2f-0742-8eca-d4a6-13c0186e40e0', 'gpu_serial': '1560921108539', 'vbios_version': '90.04.96.00.02', 'pci_bus_id': '00000000:00:1E.0', 'power_limit_default_w': 70.0, 'power_limit_enforced_w': 70.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 1590, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-512.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261109T152346Z-f92c4e)
+예상 소요: 약 125~344분 (warm 모드, 모델 4개 × 배치 6개 × 반복 3; 예열 첫 모델 60~240초·이후 60초 근처 + 조건당 빌드·A·웜업·지속 측정, 평형 판정 연장 범위)
+[1/4] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-64.jsonl --param seq_len=64
+[2/4] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-128.jsonl --param seq_len=128
+[3/4] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-256.jsonl --param seq_len=256
+[4/4] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g4dn.xlarge/google-bert--bert-base-uncased__seq_len-512.jsonl --param seq_len=512
+완료: 전부 성공

@@ -1,0 +1,80 @@
+[예측 1/6] model=google-t5/t5-small batch=1 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+1        |    12.234 ms |    18.506 ms
+[예측 2/6] model=google-t5/t5-small batch=8 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+8        |    14.290 ms |    22.515 ms
+[예측 3/6] model=google-t5/t5-small batch=16 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+16       |    18.318 ms |    27.095 ms
+[예측 4/6] model=google-t5/t5-small batch=32 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+32       |    28.750 ms |    42.191 ms
+[예측 5/6] model=google-t5/t5-small batch=64 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+64       |    48.494 ms |    71.166 ms
+[예측 6/6] model=google-t5/t5-small batch=128 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[google-t5/t5-small]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 96/97 nodes, 12 blocks
+  Pointwise routing: 251 nodes (replaced=245, added=6, dropout_zero=46, metadata_zero=2, non_tensor=0)
+  T5 fidelity metadata: guards=30, encoder_sequence=128, decoder_sequence=1, hidden=512
+128      |    90.244 ms |   132.435 ms
+작성: results/colab-t4-v4/compare_g4dn_v6/google-t5--t5-small/compare_g4dn.xlarge.md
+작성: results/colab-t4-v4/compare_g4dn_v6/google-t5--t5-small/compare_g4dn.xlarge.csv

@@ -1,0 +1,70 @@
+[예측 1/6] model=microsoft/resnet-50 batch=1 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+1        |     4.582 ms |     8.083 ms
+[예측 2/6] model=microsoft/resnet-50 batch=8 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+8        |    10.509 ms |    17.493 ms
+[예측 3/6] model=microsoft/resnet-50 batch=16 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+16       |    18.539 ms |    31.336 ms
+[예측 4/6] model=microsoft/resnet-50 batch=32 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+32       |    34.223 ms |    57.645 ms
+[예측 5/6] model=microsoft/resnet-50 batch=64 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+64       |    65.296 ms |   111.409 ms
+[예측 6/6] model=microsoft/resnet-50 batch=128 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[microsoft/resnet-50]
+Batch    |       Median |          P90
+---------------------------------------
+  Pointwise routing: 65 nodes (replaced=65, added=0, dropout_zero=0, metadata_zero=0, non_tensor=0)
+128      |   128.723 ms |   217.350 ms
+작성: results/results_colab/compare_t4_v6/resnet-50/compare_g4dn.xlarge.md
+작성: results/results_colab/compare_t4_v6/resnet-50/compare_g4dn.xlarge.csv
+  MAPE(예측 vs A) = 26.07%  (n=6/6)
+  평균 예측-vs-C 격차 = +28.33%

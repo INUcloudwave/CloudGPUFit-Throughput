@@ -1,0 +1,19 @@
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Tue Nov 10 06:57:48 2026
+Driver Version                                         : 595.112.07
+CUDA Version                                           : 13.2
+
+Attached GPUs                                          : 1
+GPU 00000000:31:00.0
+    Temperature
+        GPU Current Temp                               : 46 C
+        GPU T.Limit Temp                               : 39 C
+        GPU Shutdown T.Limit Temp                      : -5 C
+        GPU Slowdown T.Limit Temp                      : -2 C
+        GPU Max Operating T.Limit Temp                 : 0 C
+        GPU Target Temperature                         : N/A
+        Memory Current Temp                            : N/A
+        Memory Max Operating T.Limit Temp              : N/A
+

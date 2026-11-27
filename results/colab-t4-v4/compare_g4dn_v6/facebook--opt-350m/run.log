@@ -1,0 +1,74 @@
+[예측 1/6] model=facebook/opt-350m batch=1 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+1        |    18.750 ms |    27.516 ms
+[예측 2/6] model=facebook/opt-350m batch=8 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+8        |    40.457 ms |    59.489 ms
+[예측 3/6] model=facebook/opt-350m batch=16 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+16       |    79.167 ms |   116.179 ms
+[예측 4/6] model=facebook/opt-350m batch=32 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+32       |   153.276 ms |   224.935 ms
+[예측 5/6] model=facebook/opt-350m batch=64 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+64       |   302.544 ms |   443.988 ms
+[예측 6/6] model=facebook/opt-350m batch=128 target=g4dn.xlarge...
+🔍 FX Graph Parser 초기화 중 (fusion pass는 engine_mode에 따라 적용)...
+🚀 CloudSim Router 초기화 중 (모드: EAGER, CACHE-AWARE)...
+⚠️ v6 P90 is diagnostic only: held-out BERT/RoBERTa coverage is not yet calibrated to 90%.
+Eager E2E P90 calibration active: factor=1.334107, file=/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime/targets/g4dn.xlarge/p90_calibration_factor.json
+
+[facebook/opt-350m]
+Batch    |       Median |          P90
+---------------------------------------
+  Transformer Linear routing: 144/147 nodes, 24 blocks
+  Pointwise routing: 130 nodes (replaced=126, added=4, dropout_zero=0, metadata_zero=2, non_tensor=100)
+128      |   598.309 ms |   878.028 ms
+작성: results/colab-t4-v4/compare_g4dn_v6/facebook--opt-350m/compare_g4dn.xlarge.md
+작성: results/colab-t4-v4/compare_g4dn_v6/facebook--opt-350m/compare_g4dn.xlarge.csv

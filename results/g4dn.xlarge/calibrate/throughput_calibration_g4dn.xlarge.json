@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "target_instance": "g4dn.xlarge",
+  "gpu_name": "Tesla T4",
+  "method": "measured_sustained_ratio",
+  "measurement_duration_s": 90.07583862200134,
+  "measurement_window_s": 5.0,
+  "pipelining_gain": {
+    "form": "table_by_workload_batch",
+    "by_workload_batch": {
+      "decoder_llm": {
+        "1": 1.0375906660791594,
+        "8": 1.0190067870407804,
+        "16": 1.006549975133987,
+        "32": 1.0058273063750358,
+        "64": 1.0014729450115447,
+        "128": 0.9998280128143382
+      },
+      "vision_cls": {
+        "1": 1.0292259528449905,
+        "8": 1.0069760328503756,
+        "16": 1.0060100822380231,
+        "32": 0.9998057023226341,
+        "64": 0.9998459156105044,
+        "128": 0.9989431200903145
+      }
+    }
+  },
+  "throttle_ratio": {
+    "form": "table_by_batch",
+    "by_batch": {
+      "1": 0.998664551765908,
+      "8": 0.9973823503698417,
+      "16": 1.00016943045153,
+      "32": 1.0000312331098296,
+      "64": 1.001283692980617,
+      "128": 1.0011237396375767
+    },
+    "model_spread": {
+      "1": 0.001073143943015999,
+      "8": 0.0005300151553483443,
+      "16": 0.0003580964597127278,
+      "32": 0.0005654914057638639,
+      "64": 0.0006919073931612079,
+      "128": 0.0002017368827149282
+    }
+  },
+  "calibration_models": [
+    "microsoft/resnet-18",
+    "facebook/opt-125m"
+  ],
+  "calibration_rows": 12,
+  "holdout_models": [
+    "microsoft/resnet-50",
+    "facebook/opt-350m"
+  ],
+  "holdout_rows": 12,
+  "holdout_mape_before": 12.128674289709002,
+  "holdout_mape_after": 12.066557733795017,
+  "holdout_mpe_before": 9.364469006685475,
+  "holdout_mpe_after": 10.396524119760882,
+  "holdout_improved": true,
+  "holdout_per_batch": [
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 1,
+      "before_error_pct": -4.332250067653623,
+      "after_error_pct": -0.8685975113352947
+    },
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 8,
+      "before_error_pct": -1.505806739981679,
+      "after_error_pct": 0.10352773516531366
+    },
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 16,
+      "before_error_pct": -0.8295424233606115,
+      "after_error_pct": -0.16306584087474915
+    },
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 32,
+      "before_error_pct": -2.5950745873295116,
+      "after_error_pct": -2.0244062576052935
+    },
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 64,
+      "before_error_pct": -3.107493211765677,
+      "after_error_pct": -2.840212441156895
+    },
+    {
+      "model": "facebook/opt-350m",
+      "batch_size": 128,
+      "before_error_pct": -4.215064668050066,
+      "after_error_pct": -4.1239196332325845
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 1,
+      "before_error_pct": 59.97626029170685,
+      "after_error_pct": 64.43183508402316
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 8,
+      "before_error_pct": 3.8469287087465704,
+      "after_error_pct": 4.297637091287287
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 16,
+      "before_error_pct": 11.196835097268725,
+      "after_error_pct": 11.884090581520994
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 32,
+      "before_error_pct": 16.52414030407227,
+      "after_error_pct": 16.50513863839688
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 64,
+      "before_error_pct": 18.426731131811135,
+      "after_error_pct": 18.5604835602581
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "batch_size": 128,
+      "before_error_pct": 18.98796424476131,
+      "after_error_pct": 18.99577843068365
+    }
+  ],
+  "run_stage": "stage2",
+  "input_is_synthetic": false,
+  "excluded_rows": {
+    "duplicate": 0,
+    "oom": 0,
+    "measure_error": 0,
+    "prediction_error": 0,
+    "off_grid_params": 0,
+    "holdout_skipped_no_prediction": 0,
+    "holdout_skipped_no_coefficient": 0
+  },
+  "hypothesis_single_variable": {
+    "pipelining": {
+      "threshold": 0.1,
+      "note": "임계값 0.1 은 임의로 정한 값이다 (M3, §5.2) — 통계 검정 아님(트랩 F)",
+      "n_points": 12,
+      "verdict": "rejected",
+      "residual_std_ratio": 0.07387534376119559,
+      "residual_std": 0.0028551007454525328,
+      "y_range": 0.0386475459888449,
+      "fit": "y = 0.9966 + 0.0757 * x",
+      "slope": 0.07566360111598772,
+      "intercept": 0.9966129621643416,
+      "divergence_by_group": {
+        "workload_type": {
+          "diverges": true,
+          "group_mean_residuals": {
+            "decoder_llm": 0.0018494994152226847,
+            "vision_cls": -0.0018494994152227033
+          }
+        },
+        "target": {
+          "diverges": false,
+          "group_mean_residuals": {
+            "g4dn.xlarge": -9.25185853854297e-18
+          }
+        }
+      },
+      "groups_diverge_informal": true,
+      "y_range_warning": "y_range=0.0386 < 0.05 — residual_std_ratio가 작은 잡음에도 커질 수 있다 (E4). 판정 기준 자체는 바꾸지 않았다."
+    },
+    "throttle": {
+      "threshold": 0.1,
+      "note": "임계값 0.1 은 임의로 정한 값이다 (M3, §5.2) — 통계 검정 아님(트랩 F)",
+      "n_points": 12,
+      "verdict": "undetermined",
+      "residual_std_ratio": 0.3086902269582463,
+      "residual_std": 0.0013928270617088283,
+      "y_range": 0.004512054286374356,
+      "fit": "y = 1.0034 + -0.0038 * x",
+      "slope": -0.0038233530958837083,
+      "intercept": 1.003387110122173,
+      "divergence_by_group": {
+        "workload_type": {
+          "diverges": false,
+          "group_mean_residuals": {
+            "decoder_llm": 0.00036388488798507385,
+            "vision_cls": -0.0003638848879839636
+          }
+        }
+      },
+      "groups_diverge_informal": false,
+      "y_range_warning": "y_range=0.0045 < 0.05 — residual_std_ratio가 작은 잡음에도 커질 수 있다 (E4). 판정 기준 자체는 바꾸지 않았다."
+    }
+  },
+  "interpolation_rule": "측정되지 않은 배치는 인접한 두 배치의 로그 선형 보간. 격자 밖은 가장 가까운 끝값으로 clamp (외삽 금지). calibrate.py는 이 규칙을 적용하지 않는다 — 문서로만 남긴다 (§4).",
+  "application": "sustained_rps = (batch_size / predicted_median_ms * 1000) * pipelining_gain * throttle_ratio",
+  "generated_at": "2026-11-03T15:05:06.025482+00:00",
+  "source_results": [
+    "results/g4dn.xlarge/Qwen--Qwen2-1.5B.jsonl",
+    "results/g4dn.xlarge/facebook--opt-125m.jsonl",
+    "results/g4dn.xlarge/facebook--opt-350m.jsonl",
+    "results/g4dn.xlarge/facebook--wav2vec2-base-960h.jsonl",
+    "results/g4dn.xlarge/google-t5--t5-small.jsonl",
+    "results/g4dn.xlarge/microsoft--resnet-18.jsonl",
+    "results/g4dn.xlarge/microsoft--resnet-50.jsonl"
+  ],
+  "source_predictions": [
+    "results/g4dn.xlarge/compare/predictions_g4dn.xlarge.json"
+  ],
+  "sustained_correction": {
+    "definition": "k = C_measured_steady / P_predicted; corrected = P * k",
+    "status": "inconclusive",
+    "value": 1.0266421289922978,
+    "applies_to": "batch_size >= 8",
+    "do_not_apply": false,
+    "main": {
+      "n_conditions": 35,
+      "n_models": 7,
+      "median": 1.0266421289922978,
+      "mean": 1.0343720294935206,
+      "std": 0.12186271079340895,
+      "iqr": [
+        0.9669940204967323,
+        1.1202899607006813
+      ],
+      "min": 0.760825441079264,
+      "max": 1.2562345648778963,
+      "ci95": [
+        1.000345459036966,
+        1.0978834319531874
+      ]
+    },
+    "small": {
+      "n_conditions": 7,
+      "n_models": 7,
+      "median": 0.9248564050870449,
+      "mean": 0.9406791563684062,
+      "std": 0.31203156072188115,
+      "iqr": [
+        0.6757666822140967,
+        1.1056627610587566
+      ],
+      "min": 0.6250927469966867,
+      "max": 1.4719460559494049,
+      "flag": "small_batch_not_calibrated"
+    },
+    "decomposition_main": {
+      "pred_over_A_median": 0.9755764135914493,
+      "C_over_A_median": 1.000659184931445
+    },
+    "by_model": {
+      "Qwen/Qwen2-1.5B": {
+        "median": 1.1915764094814183,
+        "n": 5
+      },
+      "facebook/opt-125m": {
+        "median": 1.0057516638307362,
+        "n": 5
+      },
+      "facebook/opt-350m": {
+        "median": 1.0266421289922978,
+        "n": 5
+      },
+      "facebook/wav2vec2-base-960h": {
+        "median": 1.126450203251819,
+        "n": 5
+      },
+      "google-t5/t5-small": {
+        "median": 1.1024386443856657,
+        "n": 5
+      },
+      "microsoft/resnet-18": {
+        "median": 0.9273211117589875,
+        "n": 5
+      },
+      "microsoft/resnet-50": {
+        "median": 0.858191270401548,
+        "n": 5
+      }
+    },
+    "by_model_small": {
+      "Qwen/Qwen2-1.5B": {
+        "median": 1.4719460559494049,
+        "n": 1
+      },
+      "facebook/opt-125m": {
+        "median": 0.9248564050870449,
+        "n": 1
+      },
+      "facebook/opt-350m": {
+        "median": 1.0452843311431206,
+        "n": 1
+      },
+      "facebook/wav2vec2-base-960h": {
+        "median": 1.1660411909743928,
+        "n": 1
+      },
+      "google-t5/t5-small": {
+        "median": 0.6741883390905888,
+        "n": 1
+      },
+      "microsoft/resnet-18": {
+        "median": 0.6773450253376047,
+        "n": 1
+      },
+      "microsoft/resnet-50": {
+        "median": 0.6250927469966867,
+        "n": 1
+      }
+    },
+    "loo": {
+      "units": "percent (|P−C|/C × 100)",
+      "n": 35,
+      "before_mape_mean": 9.717364522853995,
+      "before_mape_std": 7.372397104036454,
+      "after_mape_mean": 10.842205236546787,
+      "after_mape_std": 8.185304076394406,
+      "by_model": {
+        "Qwen/Qwen2-1.5B": {
+          "k_used": 1.0109504004247993,
+          "n": 5,
+          "before_mape_mean": 15.45441929830955,
+          "after_mape_mean": 14.528611335478848
+        },
+        "facebook/opt-125m": {
+          "k_used": 1.0380385303669413,
+          "n": 5,
+          "before_mape_mean": 1.8285354502644107,
+          "after_mape_mean": 3.349317694104532
+        },
+        "facebook/opt-350m": {
+          "k_used": 1.0419002420356864,
+          "n": 5,
+          "before_mape_mean": 2.4505963260975085,
+          "after_mape_mean": 1.7174083759833998
+        },
+        "facebook/wav2vec2-base-960h": {
+          "k_used": 1.0109504004247993,
+          "n": 5,
+          "before_mape_mean": 11.426452969910919,
+          "after_mape_mean": 10.456537162886649
+        },
+        "google-t5/t5-small": {
+          "k_used": 1.0209652041664259,
+          "n": 5,
+          "before_mape_mean": 15.235311261798639,
+          "after_mape_mean": 15.135418589612774
+        },
+        "microsoft/resnet-18": {
+          "k_used": 1.0380385303669413,
+          "n": 5,
+          "before_mape_mean": 7.829716456264942,
+          "after_mape_mean": 10.40985918546759
+        },
+        "microsoft/resnet-50": {
+          "k_used": 1.0571350022024193,
+          "n": 5,
+          "before_mape_mean": 13.796519897332,
+          "after_mape_mean": 20.298284312293717
+        }
+      }
+    },
+    "pipelining_gain_check": {
+      "status": "no_correction",
+      "median": 1.0006337090616193,
+      "ci95": [
+        0.999360654734695,
+        1.0059186943065295
+      ],
+      "n_conditions": 42
+    },
+    "software_fp": "48960ff8a9",
+    "thermal_mode": "warm",
+    "predictor_source": {
+      "eager_runtime_root": "/Users/wanryl/Desktop/University/cloudwave/CloudGPUFit/orchestrator/eager_runtime",
+      "commit": "2d6198bf53788af1a42c8b462e1169f7e3606120",
+      "dirty": false,
+      "branch": "localPrototype",
+      "predictor_version": "eager_v6_first_token_structural",
+      "first_token_calibration_file": "first_token_calibration.json",
+      "first_token_calibration_exists": false
+    },
+    "predictor_version": "eager_v6_first_token_structural",
+    "tau": 0.05,
+    "bootstrap": {
+      "n": 2000,
+      "seed": 0,
+      "unit": "condition"
+    },
+    "sample_criterion": {
+      "main_min_models": 3,
+      "main_min_conditions": 10
+    },
+    "excluded_rows": {
+      "not_in_universe_or_target": 0,
+      "off_grid": 0,
+      "not_ok": 0,
+      "not_warm": 0,
+      "steady_not_passed": 0,
+      "env_pin_mismatch": 0,
+      "no_prediction": 0,
+      "other_software_fp": 0,
+      "stale_workload_definition": 0
+    },
+    "n_rows_used": 42,
+    "warnings": [
+      "k_varies_by_model: 모델별 k 중앙값 범위 0.333 ≥ 0.1 — 단일 계수 가정이 흔들린다 (모델 축이 필요할 수 있다, F5/F6)"
+    ]
+  }
+}

@@ -1,0 +1,471 @@
+instance,model,workload_type,params,max_ok_batch,max_ok_memory_allocated_mb,max_ok_memory_reserved_mb,gpu_memory_total_mb,memory_ratio,first_oom_batch,first_oom_stage,first_oom_memory_allocated_mb,skipped_batches,n_ok_batches
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4441.9189453125,4884.0,14912.6875,0.2978617331927931,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,5930.419921875,6766.0,14912.6875,0.3976761346252981,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,8907.421875,10338.0,14912.6875,0.5973049374903082,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4741.9404296875,5618.0,14912.6875,0.3179802721466201,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,5930.419921875,6766.0,14912.6875,0.3976761346252981,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,8907.421875,10338.0,14912.6875,0.5973049374903082,,,,,6
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",64,4389.0126953125,5048.0,14912.6875,0.2943139990905395,,,,,5
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",64,4659.6376953125,5294.0,14912.6875,0.3124612981605428,,,,,5
+g4dn.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",32,4441.92138671875,5262.0,14912.6875,0.29786189690615794,,,,,4
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3248.8154296875,3622.0,14912.6875,0.21785579760103604,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,4389.31640625,4944.0,14912.6875,0.2943343650331303,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,6670.318359375,7912.0,14912.6875,0.447291499897319,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3581.47265625,6910.0,14912.6875,0.24016279133120708,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,4389.31640625,4944.0,14912.6875,0.2943343650331303,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,6670.318359375,7914.0,14912.6875,0.447291499897319,,,,,6
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",64,3325.4560546875,12092.0,14912.6875,0.22299508755128813,,,,,5
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",64,3565.7998046875,6872.0,14912.6875,0.23911181701403586,,,,,5
+g4dn.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",32,3248.81787109375,3620.0,14912.6875,0.2178559613144009,,,,,4
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3999.03173828125,4384.0,14912.6875,0.2681630482957046,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,7714.65771484375,8924.0,14912.6875,0.5173217580562692,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,7703.0107421875,10112.0,14912.6875,0.516540747077782,128,warmup,8939.23779296875,,5
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3999.03173828125,5220.0,14912.6875,0.2681630482957046,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,7715.28271484375,8918.0,14912.6875,0.517363668677678,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,7703.0107421875,10112.0,14912.6875,0.516540747077782,128,warmup,8939.23779296875,,5
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6146.48681640625,14774.0,14912.6875,0.4121649311303714,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,7715.28271484375,9914.0,14912.6875,0.517363668677678,,,,,6
+g4dn.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,7703.0107421875,10112.0,14912.6875,0.516540747077782,128,warmup,8939.23779296875,,5
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",32,10105.05908203125,11640.0,14912.6875,0.6776148888006438,64,warmup,11864.2421875,128,4
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",32,13177.36376953125,14778.0,14912.6875,0.8836344065770338,64,warmup,11864.2421875,128,4
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",16,12384.54638671875,14778.0,14912.6875,0.8304704558932621,32,warmup,14137.458984375,"64,128",3
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",32,11680.87939453125,12548.0,14912.6875,0.7832846624413775,64,warmup,13769.45166015625,128,4
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",16,10101.27783203125,11652.0,14912.6875,0.6773613295411206,32,warmup,11864.8984375,"64,128",3
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",16,13172.95751953125,14778.0,14912.6875,0.8833389366961019,32,warmup,11864.8984375,"64,128",3
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",16,10143.74267578125,10950.0,14912.6875,0.6802088943244636,32,warmup,13818.67041015625,"64,128",3
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",16,11677.89306640625,12678.0,14912.6875,0.7830844082534587,32,warmup,13818.67041015625,"64,128",3
+g4dn.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",8,10099.59814453125,11780.0,14912.6875,0.6772486947460845,16,warmup,11864.9140625,"32,64,128",2
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,2291.40576171875,3302.0,14912.6875,0.15365478299728,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,3443.49951171875,14766.0,14912.6875,0.2309107269711613,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,5747.43701171875,14772.0,14912.6875,0.3854058506703604,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,2889.56201171875,3142.0,14912.6875,0.19376534321655636,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,4041.59326171875,4526.0,14912.6875,0.2710170961282968,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,6347.62451171875,14772.0,14912.6875,0.4256526204092153,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,5635.96923828125,7366.0,14912.6875,0.37793115682744977,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,5635.96923828125,7366.0,14912.6875,0.37793115682744977,,,,,6
+g4dn.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,7592.6611328125,8802.0,14912.6875,0.5091410339559854,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,805.15771484375,908.0,14912.6875,0.053991456257884436,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,1189.28076171875,4794.0,14912.6875,0.07974959320503094,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,1957.03271484375,14740.0,14912.6875,0.13123273151427267,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,1084.72119140625,1440.0,14912.6875,0.07273814269937931,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,1395.47021484375,1632.0,14912.6875,0.09357603817848058,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,2165.34521484375,10180.0,14912.6875,0.14520154162982024,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,3581.28369140625,4704.0,14912.6875,0.2401501199167655,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,3581.28369140625,4704.0,14912.6875,0.2401501199167655,,,,,6
+g4dn.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,3581.28369140625,4704.0,14912.6875,0.2401501199167655,,,,,6
+g4dn.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 128}",128,263.20849609375,448.0,14912.6875,0.017649970610176736,,,,,6
+g4dn.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 224}",128,768.45849609375,1290.0,14912.6875,0.05153051695703742,,,,,6
+g4dn.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 256}",128,997.23193359375,1676.0,14912.6875,0.06687137604095506,,,,,6
+g4dn.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 512}",128,3931.23193359375,6594.0,14912.6875,0.2636165971823489,,,,,6
+g4dn.xlarge,google/vit-large-patch16-224,vision_cls,{},128,1271.576171875,1582.0,14912.6875,0.08526807605101361,,,,,6
+g4dn.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 128}",128,187.60498046875,286.0,14912.6875,0.012580226097324844,,,,,6
+g4dn.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 224}",128,509.45556640625,644.0,14912.6875,0.034162558989199635,,,,,6
+g4dn.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 256}",128,655.60498046875,994.0,14912.6875,0.043962899408222025,,,,,6
+g4dn.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 512}",128,2527.60498046875,3826.0,14912.6875,0.16949359265181074,,,,,6
+g4dn.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 128}",128,310.01123046875,476.0,14912.6875,0.02078842130023512,,,,,6
+g4dn.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 224}",128,829.01123046875,1340.0,14912.6875,0.05559100131808904,,,,,6
+g4dn.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 256}",128,1066.01123046875,1664.0,14912.6875,0.07148350895629979,,,,,6
+g4dn.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 512}",128,4090.01123046875,6158.0,14912.6875,0.2742638595805585,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4293.5927734375,5100.0,14912.6875,0.28791542593764535,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,8300.90625,9898.0,14912.6875,0.5566338227096893,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,8288.63818359375,9894.0,14912.6875,0.5558111630511771,128,warmup,10099.24365234375,,5
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4293.5927734375,5102.0,14912.6875,0.28791542593764535,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,8300.90625,9898.0,14912.6875,0.5566338227096893,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,8288.63818359375,9894.0,14912.6875,0.5558111630511771,128,warmup,10099.24365234375,,5
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6155.13916015625,14778.0,14912.6875,0.4127451312954992,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,8300.90625,9898.0,14912.6875,0.5566338227096893,,,,,6
+g4dn.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,8288.63818359375,9894.0,14912.6875,0.5558111630511771,128,warmup,10099.24365234375,,5
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,6973.31005859375,7642.0,14912.6875,0.4676092125308567,,,,,6
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,11626.2021484375,14526.0,14912.6875,0.7796181706642414,,,,,6
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,11613.93408203125,14524.0,14912.6875,0.7787955110057292,128,warmup,12358.41455078125,,5
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,10040.93505859375,14778.0,14912.6875,0.6733149245294485,,,,,6
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,13117.81005859375,14528.0,14912.6875,0.8796409137248903,,,,,6
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,11613.93408203125,14524.0,14912.6875,0.7787955110057292,128,warmup,12358.41455078125,,5
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",64,8455.515625,14758.0,14912.6875,0.5670014626806872,128,warmup,14155.10986328125,,5
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",64,9984.453125,14774.0,14912.6875,0.6695274158329946,128,warmup,13129.81298828125,,5
+g4dn.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,13057.953125,14768.0,14912.6875,0.8756270876728289,128,warmup,12358.41455078125,,5
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",64,12758.24462890625,14776.0,14912.6875,0.8555295367723792,128,warmup,11915.73681640625,,5
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",32,10334.9853515625,12830.0,14912.6875,0.6930330533354568,64,warmup,11915.7373046875,128,4
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",16,9138.80517578125,10456.0,14912.6875,0.6128208061612804,32,warmup,11915.7392578125,"64,128",3
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",32,10381.87890625,14768.0,14912.6875,0.6961775941626887,64,warmup,12782.85693359375,128,4
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",32,12726.67529296875,14774.0,14912.6875,0.853412591993814,64,warmup,11915.7373046875,128,4
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",16,10328.83349609375,14772.0,14912.6875,0.6926205283986371,32,warmup,11915.7392578125,"64,128",3
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",16,9251.4140625,14762.0,14912.6875,0.620372019630935,32,warmup,14265.8955078125,"64,128",3
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",16,10371.8486328125,14774.0,14912.6875,0.6955049941744236,32,warmup,12739.49267578125,"64,128",3
+g4dn.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",16,12711.6689453125,14772.0,14912.6875,0.8524063114252545,32,warmup,11915.7392578125,"64,128",3
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4441.9189453125,4884.0,22589.625,0.19663535562509338,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,5930.419921875,6766.0,22589.625,0.2625284803034579,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,8907.421875,10338.0,22589.625,0.39431472966018694,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4741.9404296875,5618.0,22589.625,0.20991673963987892,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,5930.419921875,6766.0,22589.625,0.2625284803034579,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,8907.421875,10338.0,22589.625,0.39431472966018694,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,5823.044921875,7088.0,22589.625,0.2577751920129263,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,6366.482421875,7826.0,22589.625,0.2818321429361931,,,,,6
+g5.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,8907.421875,10340.0,22589.625,0.39431472966018694,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3248.8154296875,3622.0,22589.625,0.1438189181842328,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,4389.31640625,4944.0,22589.625,0.19430674064974518,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,6670.318359375,7912.0,22589.625,0.2952823855807699,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3581.47265625,6910.0,22589.625,0.15854502481780905,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,4389.31640625,4944.0,22589.625,0.19430674064974518,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,6670.318359375,7914.0,22589.625,0.2952823855807699,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,4542.34765625,22146.0,22589.625,0.20108114482865475,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,5022.84765625,17594.0,22589.625,0.22235197159094053,,,,,6
+g5.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,6670.318359375,7914.0,22589.625,0.2952823855807699,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3999.03173828125,4336.0,22589.625,0.1770295761120979,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,7714.65771484375,9116.0,22589.625,0.3415133148444806,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,15151.78466796875,19966.0,22589.625,0.6707408674543623,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3999.03173828125,5220.0,22589.625,0.1770295761120979,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,7715.28271484375,9110.0,22589.625,0.34154098241311,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,15151.78466796875,19966.0,22589.625,0.6707408674543623,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6147.42431640625,22236.0,22589.625,0.27213485466917886,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,7715.28271484375,9206.0,22589.625,0.34154098241311,,,,,6
+g5.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,15151.78466796875,19968.0,22589.625,0.6707408674543623,,,,,6
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",64,14763.02783203125,17168.0,22589.625,0.6535313371528412,128,warmup,17993.2734375,,5
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",64,20907.63720703125,22268.0,22589.625,0.9255415796867478,128,warmup,17993.2734375,,5
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",32,19321.97314453125,22268.0,22589.625,0.8553472288509105,64,warmup,21543.86767578125,128,4
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",64,17916.32470703125,18958.0,22589.625,0.7931218294695573,128,warmup,21153.625,,5
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",32,14754.68408203125,17130.0,22589.625,0.6531619751116386,64,warmup,17940.955078125,128,4
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",32,20898.79345703125,22260.0,22589.625,0.9251500835906418,64,warmup,17940.955078125,128,4
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",32,14834.52001953125,15908.0,22589.625,0.6566961611594372,64,warmup,21129.45751953125,128,4
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",32,17907.82470703125,19364.0,22589.625,0.7927455505361974,64,warmup,21129.45751953125,128,4
+g5.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",16,14749.77685546875,17326.0,22589.625,0.6529447414673218,32,warmup,17920.078125,"64,128",3
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,2291.40576171875,3302.0,22589.625,0.10143620187226438,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,3443.49853515625,22262.0,22589.625,0.15243717127470022,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,5747.43701171875,22264.0,22589.625,0.2544281727438481,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,2889.56201171875,3142.0,22589.625,0.12791544842903546,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,4041.59326171875,4526.0,22589.625,0.17891369430518436,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,6347.43701171875,22264.0,22589.625,0.28098903862807595,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,5635.96923828125,7366.0,22589.625,0.2494937051093699,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,5635.96923828125,7366.0,22589.625,0.2494937051093699,,,,,6
+g5.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,7592.6611328125,8802.0,22589.625,0.3361127567550369,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,805.15771484375,908.0,22589.625,0.03564281013269366,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,1189.28076171875,4794.0,22589.625,0.05264721135117338,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,1957.03271484375,22042.0,22589.625,0.0866341391166852,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,1084.72119140625,1440.0,22589.625,0.04801855681120205,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,1395.47021484375,1632.0,22589.625,0.061774828703165724,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,2165.34521484375,10180.0,22589.625,0.09585573974086556,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,3581.28369140625,4704.0,22589.625,0.15853665970135628,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,3581.28369140625,4704.0,22589.625,0.15853665970135628,,,,,6
+g5.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,3581.28369140625,4704.0,22589.625,0.15853665970135628,,,,,6
+g5.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 128}",128,263.20849609375,448.0,22589.625,0.011651742607225662,,,,,6
+g5.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 224}",128,768.45849609375,1290.0,22589.625,0.034018205087235846,,,,,6
+g5.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 256}",128,997.23193359375,1676.0,22589.625,0.0441455727394213,,,,,6
+g5.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 512}",128,3931.23193359375,6594.0,22589.625,0.17402820691329537,,,,,6
+g5.xlarge,google/vit-large-patch16-224,vision_cls,{},128,1271.576171875,1582.0,22589.625,0.056290273604586175,,,,,6
+g5.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 128}",128,187.60498046875,286.0,22589.625,0.008304917875739415,,,,,6
+g5.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 224}",128,509.45556640625,644.0,22589.625,0.022552634955482882,,,,,6
+g5.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 256}",128,655.60498046875,994.0,22589.625,0.02902239326543712,,,,,6
+g5.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 512}",128,2527.60498046875,3826.0,22589.625,0.11189229482422794,,,,,6
+g5.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 128}",128,310.01123046875,458.0,22589.625,0.013723611191808186,,,,,6
+g5.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 224}",128,829.01123046875,1340.0,22589.625,0.036698760181665256,,,,,6
+g5.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 256}",128,1066.01123046875,1598.0,22589.625,0.047190302205935244,,,,,6
+g5.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 512}",128,4090.01123046875,6158.0,22589.625,0.1810570662624435,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4293.5927734375,5100.0,22589.625,0.19006923636127204,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,8300.90625,9898.0,22589.625,0.3674654293729976,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,16309.908203125,19542.0,22589.625,0.7220088072787839,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4293.5927734375,5102.0,22589.625,0.19006923636127204,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,8300.90625,9898.0,22589.625,0.3674654293729976,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,16309.908203125,19546.0,22589.625,0.7220088072787839,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6156.07666015625,22218.0,22589.625,0.2725178775723922,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,8300.90625,9900.0,22589.625,0.3674654293729976,,,,,6
+g5.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,16309.908203125,19546.0,22589.625,0.7220088072787839,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,6973.31005859375,7642.0,22589.625,0.3086952553924091,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,11626.2021484375,14526.0,22589.625,0.5146699933459498,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,11613.93408203125,14524.0,22589.625,0.5141269092351577,128,warmup,16336.53955078125,,5
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,10041.68505859375,22264.0,22589.625,0.44452641682160504,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,13117.81005859375,14528.0,22589.625,0.5807006561018055,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,11613.93408203125,14524.0,22589.625,0.5141269092351577,128,warmup,16336.53955078125,,5
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,16200.18505859375,22266.0,22589.625,0.7171515710683002,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,19259.31005859375,22264.0,22589.625,0.852573252481781,,,,,6
+g5.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,13058.703125,15520.0,22589.625,0.5780841038751197,128,warmup,16336.53955078125,,5
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",64,12757.65869140625,22248.0,22589.625,0.5647574358319915,128,warmup,21343.69091796875,,5
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",64,17509.86767578125,22238.0,22589.625,0.7751287449783363,128,warmup,18195.58154296875,,5
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",32,15139.57568359375,17998.0,22589.625,0.6702003987934173,64,warmup,18195.5830078125,128,4
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",64,17509.54736328125,22270.0,22589.625,0.7751145653494137,128,warmup,21343.69091796875,,5
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",32,12725.21044921875,22270.0,22589.625,0.5633210134837896,64,warmup,21192.88427734375,128,4
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",32,17501.89013671875,22248.0,22589.625,0.7747755944031275,64,warmup,18195.5830078125,128,4
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",32,15102.53076171875,22270.0,22589.625,0.6685604901240614,64,warmup,21938.19580078125,128,4
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",32,17502.32177734375,22270.0,22589.625,0.7747947023177122,64,warmup,21192.88427734375,128,4
+g5.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",16,12711.0830078125,22258.0,22589.625,0.5626956183563251,32,warmup,20933.078125,"64,128",3
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4441.9189453125,4884.0,22565.125,0.19684885172639194,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,5930.419921875,6766.0,22565.125,0.26281351961821614,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,8907.421875,10338.0,22565.125,0.3947428554018646,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4741.9404296875,5618.0,22565.125,0.2101446559541549,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,5930.419921875,6766.0,22565.125,0.26281351961821614,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,8907.421875,10338.0,22565.125,0.3947428554018646,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,5822.232421875,7120.0,22565.125,0.25801906357155124,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,6366.357421875,7842.0,22565.125,0.2821326016086771,,,,,6
+g6.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,8907.421875,10340.0,22565.125,0.3947428554018646,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3248.8154296875,3622.0,22565.125,0.1439750690362894,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,4389.31640625,4944.0,22565.125,0.19451770846605104,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,6670.318359375,7912.0,22565.125,0.29560298732557433,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3581.47265625,6910.0,22565.125,0.15871716448501835,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,4389.31640625,4944.0,22565.125,0.19451770846605104,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,6670.318359375,7914.0,22565.125,0.29560298732557433,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,4542.34765625,22146.0,22565.125,0.20129946792893902,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,5021.84765625,17622.0,22565.125,0.22254907323801662,,,,,6
+g6.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,6670.318359375,7914.0,22565.125,0.29560298732557433,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3999.03173828125,4384.0,22565.125,0.1772217853116812,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,7714.65771484375,8924.0,22565.125,0.34188411164767535,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,15151.78466796875,19966.0,22565.125,0.6714691218403953,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3999.03173828125,5220.0,22565.125,0.1772217853116812,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,7715.28271484375,8918.0,22565.125,0.3419118092562638,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,15151.78466796875,19966.0,22565.125,0.6714691218403953,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6146.29931640625,22284.0,22565.125,0.2723804683734856,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,7715.28271484375,9914.0,22565.125,0.3419118092562638,,,,,6
+g6.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,15151.78466796875,19968.0,22565.125,0.6714691218403953,,,,,6
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",64,14763.02783203125,17168.0,22565.125,0.6542409063557703,128,warmup,17993.2734375,,5
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",64,20907.63720703125,22320.0,22565.125,0.9265464829922835,128,warmup,17993.2734375,,5
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",32,19321.97314453125,22322.0,22565.125,0.856275918902787,64,warmup,21675.71337890625,128,4
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",64,17916.32470703125,18958.0,22565.125,0.7939829585269857,128,warmup,21153.625,,5
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",32,14754.68408203125,17130.0,22565.125,0.6538711432811141,64,warmup,17940.955078125,128,4
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",32,20898.79345703125,22314.0,22565.125,0.9261545618307565,64,warmup,17940.955078125,128,4
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",32,14834.52001953125,15908.0,22565.125,0.6574091665581844,64,warmup,21176.806640625,128,4
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",32,17907.82470703125,19364.0,22565.125,0.7936062710501826,64,warmup,21176.806640625,128,4
+g6.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",16,14749.77685546875,17326.0,22565.125,0.6536536737761811,32,warmup,17920.078125,"64,128",3
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,2291.40576171875,3302.0,22565.125,0.10154633584873782,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,3443.49853515625,22310.0,22565.125,0.15260267936278882,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,5747.43701171875,22322.0,22565.125,0.2547044171799957,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,2889.56201171875,3142.0,22565.125,0.1280543321483373,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,4041.59326171875,4526.0,22565.125,0.17910794917904288,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,6347.43701171875,22320.0,22565.125,0.28129412142493115,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,5635.96923828125,7364.0,22565.125,0.24976459196575468,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,5635.96923828125,7364.0,22565.125,0.24976459196575468,,,,,6
+g6.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,7592.6611328125,8800.0,22565.125,0.3364776899225021,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,805.15771484375,908.0,22565.125,0.03568150918037237,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,1189.28076171875,4794.0,22565.125,0.05270437286382194,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,1957.03271484375,22042.0,22565.125,0.08672820180893082,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,1084.72119140625,1440.0,22565.125,0.04807069277951042,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,1395.47021484375,1632.0,22565.125,0.061841900492186505,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,2165.34521484375,10180.0,22565.125,0.09595981475146936,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,3581.28369140625,4704.0,22565.125,0.15870879028617169,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,3581.28369140625,4704.0,22565.125,0.15870879028617169,,,,,6
+g6.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,3581.28369140625,4704.0,22565.125,0.15870879028617169,,,,,6
+g6.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 128}",128,263.20849609375,448.0,22565.125,0.011664393443145118,,,,,6
+g6.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 224}",128,768.45849609375,1290.0,22565.125,0.034055140226067884,,,,,6
+g6.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 256}",128,997.23193359375,1676.0,22565.125,0.044193503629771605,,,,,6
+g6.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 512}",128,3931.23193359375,6594.0,22565.125,0.17421715738750615,,,,,6
+g6.xlarge,google/vit-large-patch16-224,vision_cls,{},128,1270.826171875,1530.0,22565.125,0.05631815342813302,,,,,6
+g6.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 128}",128,187.60498046875,286.0,22565.125,0.008313934909234936,,,,,6
+g6.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 224}",128,508.45556640625,594.0,22565.125,0.022532805220722242,,,,,6
+g6.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 256}",128,655.58056640625,862.0,22565.125,0.029052822282449133,,,,,6
+g6.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 512}",128,2527.58056640625,3310.0,22565.125,0.11201269952664787,,,,,6
+g6.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 128}",128,294.0126953125,360.0,22565.125,0.013029517687692845,,,,,6
+g6.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 224}",128,780.7626953125,994.0,22565.125,0.03460041525639676,,,,,6
+g6.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 256}",128,1002.0126953125,1146.0,22565.125,0.04440536869671673,,,,,6
+g6.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 512}",128,3834.0126953125,4362.0,22565.125,0.16990877273281224,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4293.5927734375,5100.0,22565.125,0.19027560332315907,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,8300.90625,9898.0,22565.125,0.36786440358739425,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,16309.908203125,19542.0,22565.125,0.7227927256385683,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4293.5927734375,5102.0,22565.125,0.19027560332315907,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,8300.90625,9898.0,22565.125,0.36786440358739425,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,16309.908203125,19546.0,22565.125,0.7227927256385683,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6155.51416015625,22290.0,22565.125,0.272788834990112,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,8300.90625,9900.0,22565.125,0.36786440358739425,,,,,6
+g6.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,16309.908203125,19546.0,22565.125,0.7227927256385683,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,6973.31005859375,7642.0,22565.125,0.30903042011040266,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,11626.2021484375,14526.0,22565.125,0.5152287943646445,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,11613.93408203125,14524.0,22565.125,0.5146851206023122,128,warmup,16336.53955078125,,5
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,10041.68505859375,22306.0,22565.125,0.44500905971465926,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,13117.81005859375,14528.0,22565.125,0.5813311496654129,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,11613.93408203125,14524.0,22565.125,0.5146851206023122,128,warmup,16336.53955078125,,5
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,16200.18505859375,22318.0,22565.125,0.7179302157020513,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,19259.56005859375,22322.0,22565.125,0.8535100097426338,,,,,6
+g6.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,13058.703125,15520.0,22565.125,0.5787117565269415,128,warmup,16336.53955078125,,5
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",64,12757.65869140625,22292.0,22565.125,0.5653706191038715,128,warmup,21343.69091796875,,5
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",64,17509.86767578125,22314.0,22565.125,0.7759703381116324,128,warmup,18195.58154296875,,5
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",32,15139.57568359375,17998.0,22565.125,0.6709280663676248,64,warmup,18195.5830078125,128,4
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",64,17509.54736328125,22318.0,22565.125,0.7759561430872308,128,warmup,21343.69091796875,,5
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",32,12725.21044921875,22314.0,22565.125,0.5639326371654821,64,warmup,21192.88427734375,128,4
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",32,17501.89013671875,22316.0,22565.125,0.7756168041045086,64,warmup,18195.5830078125,128,4
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",32,15102.53076171875,22318.0,22565.125,0.6692863771735699,64,warmup,21938.19580078125,128,4
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",32,17502.32177734375,22322.0,22565.125,0.7756359327654401,64,warmup,21192.88427734375,128,4
+g6.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",16,12711.0830078125,22302.0,22565.125,0.5633065630175991,32,warmup,21163.88671875,"64,128",3
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4441.9189453125,4884.0,45459.5,0.09771156623615526,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,5930.419921875,6766.0,45459.5,0.13045501868421341,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,8907.421875,10338.0,45459.5,0.19594192358032975,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4741.9404296875,5618.0,45459.5,0.1043113195192974,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,5930.419921875,6766.0,45459.5,0.13045501868421341,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,8907.421875,10338.0,45459.5,0.19594192358032975,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,5822.232421875,7120.0,45459.5,0.12807515308956324,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,6366.357421875,7842.0,45459.5,0.1400445984200222,,,,,6
+g6e.xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,8907.421875,10340.0,45459.5,0.19594192358032975,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3248.8154296875,3622.0,45459.5,0.07146614964281393,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,4389.31640625,4944.0,45459.5,0.09655443650392108,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,6670.318359375,7912.0,45459.5,0.14673101022613536,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3581.47265625,6910.0,45459.5,0.07878381100210077,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,4389.31640625,4944.0,45459.5,0.09655443650392108,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,6670.318359375,7914.0,45459.5,0.14673101022613536,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,4542.34765625,39806.0,45459.5,0.09992075707497883,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,5021.84765625,17622.0,45459.5,0.11046860735929784,,,,,6
+g6e.xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,6670.318359375,7914.0,45459.5,0.14673101022613536,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3999.03173828125,4384.0,45459.5,0.08796910960924009,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,7714.65771484375,8924.0,45459.5,0.1697039719936152,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,15151.78466796875,19966.0,45459.5,0.33330293267565086,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3999.03173828125,5220.0,45459.5,0.08796910960924009,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,7715.28271484375,8918.0,45459.5,0.16971772049502853,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,15151.78466796875,19966.0,45459.5,0.33330293267565086,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6144.98681640625,43878.0,45459.5,0.13517497588856564,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,7715.28271484375,9914.0,45459.5,0.16971772049502853,,,,,6
+g6e.xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,15151.78466796875,19968.0,45459.5,0.33330293267565086,,,,,6
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,24078.873046875,27968.0,45459.5,0.5296774721867816,,,,,6
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,36368.091796875,44936.0,45459.5,0.8000108183520497,,,,,6
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",64,33196.85595703125,44936.0,45459.5,0.7302512336702175,128,warmup,44240.24755859375,,5
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,30338.841796875,32022.0,45459.5,0.6673817749177839,,,,,6
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,42674.748046875,44824.0,45459.5,0.9387421341386288,,,,,6
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",64,36350.78125,44938.0,45459.5,0.7996300278269669,128,warmup,44210.900390625,,5
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",64,24203.73095703125,25676.0,45459.5,0.5324240468335827,128,measure,42956.091796875,,5
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",64,30367.71533203125,32332.0,45459.5,0.6680169234600304,128,warmup,42956.091796875,,5
+g6e.xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",64,42657.4375,44834.0,45459.5,0.9383613436135462,128,warmup,42956.091796875,,5
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,2291.40576171875,3302.0,45459.5,0.05040543256566284,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,3443.46826171875,24566.0,45459.5,0.07574804522088342,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,5747.43701171875,44920.0,45459.5,0.12642983340597125,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,2889.56201171875,3142.0,45459.5,0.06356343584330558,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,4041.59326171875,4526.0,45459.5,0.0889053610734555,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,6347.06201171875,44878.0,45459.5,0.13962014566193534,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,5635.96923828125,7364.0,45459.5,0.12397780966093445,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,5635.96923828125,7364.0,45459.5,0.12397780966093445,,,,,6
+g6e.xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,7592.6611328125,8800.0,45459.5,0.16702033970484717,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,805.15771484375,908.0,45459.5,0.017711539168793103,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,1189.28076171875,4794.0,45459.5,0.026161325173368603,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,1957.03271484375,22042.0,45459.5,0.043050027273589676,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,1084.72119140625,1440.0,45459.5,0.0238612653330162,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,1395.47021484375,1632.0,45459.5,0.030696998753698346,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,2165.34521484375,10180.0,45459.5,0.047632402794657885,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,3581.28369140625,4704.0,45459.5,0.07877965422862658,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,3581.28369140625,4704.0,45459.5,0.07877965422862658,,,,,6
+g6e.xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,3581.28369140625,4704.0,45459.5,0.07877965422862658,,,,,6
+g6e.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 128}",128,263.20849609375,448.0,45459.5,0.005789955808879332,,,,,6
+g6e.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 224}",128,768.45849609375,1290.0,45459.5,0.016904244351428194,,,,,6
+g6e.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 256}",128,997.23193359375,1676.0,45459.5,0.02193671143751581,,,,,6
+g6e.xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 512}",128,3931.23193359375,6594.0,45459.5,0.08647767647232701,,,,,6
+g6e.xlarge,google/vit-large-patch16-224,vision_cls,{},128,1270.826171875,1530.0,45459.5,0.027955128672224726,,,,,6
+g6e.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 128}",128,187.60498046875,286.0,45459.5,0.004126859742600557,,,,,6
+g6e.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 224}",128,508.45556640625,594.0,45459.5,0.011184803317375905,,,,,6
+g6e.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 256}",128,655.58056640625,862.0,45459.5,0.014421200550077541,,,,,6
+g6e.xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 512}",128,2527.58056640625,3310.0,45459.5,0.055600711983331316,,,,,6
+g6e.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 128}",128,294.0126953125,360.0,45459.5,0.006467574331272891,,,,,6
+g6e.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 224}",128,780.7626953125,994.0,45459.5,0.017174907231986714,,,,,6
+g6e.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 256}",128,1002.0126953125,1146.0,45459.5,0.02204187673231118,,,,,6
+g6e.xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 512}",128,3834.0126953125,4362.0,45459.5,0.08433908633646432,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4293.5927734375,5100.0,45459.5,0.09444874610229985,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,8300.90625,9898.0,45459.5,0.1826000340962835,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,16309.908203125,19542.0,45459.5,0.3587788735715307,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4293.5927734375,5102.0,45459.5,0.09444874610229985,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,8300.90625,9898.0,45459.5,0.1826000340962835,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,16309.908203125,19546.0,45459.5,0.3587788735715307,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6154.9580078125,37410.0,45459.5,0.13539431819119216,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,8300.90625,9900.0,45459.5,0.1826000340962835,,,,,6
+g6e.xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,16309.908203125,19546.0,45459.5,0.3587788735715307,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,6973.31005859375,7642.0,45459.5,0.15339610111404106,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,11626.2021484375,14526.0,45459.5,0.2557485706714218,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,22515.2041015625,28302.0,45459.5,0.4952805046593671,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,10041.93505859375,44936.0,45459.5,0.22089849335328698,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,13117.81005859375,14528.0,45459.5,0.2885603682089277,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,22515.2041015625,28304.0,45459.5,0.4952805046593671,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,16200.43505859375,44936.0,45459.5,0.3563707268798326,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,19258.81005859375,44912.0,45459.5,0.42364764369589963,,,,,6
+g6e.xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,25409.06005859375,31296.0,45459.5,0.5589383970037891,,,,,6
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,22373.96728515625,44914.0,45459.5,0.4921736333474026,,,,,6
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,31948.65087890625,44910.0,45459.5,0.702793714821022,,,,,6
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",64,27182.75,32892.0,45459.5,0.5979553228698072,128,warmup,35696.33349609375,,5
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,31996.83837890625,44938.0,45459.5,0.7038537242799909,,,,,6
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,41570.51025390625,44932.0,45459.5,0.9144515503669475,,,,,6
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",64,31923.5517578125,44902.0,45459.5,0.7022415943380922,128,warmup,35696.33349609375,,5
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",64,27108.41650390625,44938.0,45459.5,0.596320164188041,128,warmup,44313.02197265625,,5
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",64,31947.1298828125,44930.0,45459.5,0.7027602565539106,128,warmup,41625.20068359375,,5
+g6e.xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",64,41557.7158203125,44928.0,45459.5,0.9141701035055929,128,warmup,35696.33349609375,,5
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4441.9189453125,4884.0,32129.125,0.1382520982227963,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,5930.419921875,6766.0,32129.125,0.18458081014889138,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,8907.421875,10338.0,32129.125,0.27723823400108155,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4741.9404296875,5618.0,32129.125,0.14759008935623052,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,5930.419921875,6766.0,32129.125,0.18458081014889138,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,8907.421875,10338.0,32129.125,0.27723823400108155,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,5822.232421875,7120.0,32129.125,0.18121353824217123,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,6366.357421875,7842.0,32129.125,0.19814910682674988,,,,,6
+g7.2xlarge,Qwen/Qwen2-1.5B,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,8907.421875,10340.0,32129.125,0.27723823400108155,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3248.8154296875,3622.0,32129.125,0.10111745743737185,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,4389.31640625,4944.0,32129.125,0.1366148753272926,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,6670.318359375,7912.0,32129.125,0.2076097111071341,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3581.47265625,6910.0,32129.125,0.1114712167309256,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,4389.31640625,4944.0,32129.125,0.1366148753272926,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,6670.318359375,7914.0,32129.125,0.2076097111071341,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,4541.34765625,31798.0,32129.125,0.1413467580038361,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,5021.84765625,17622.0,32129.125,0.15630203611987567,,,,,6
+g7.2xlarge,TinyLlama/TinyLlama-1.1B-Chat-v1.0,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,6670.318359375,7914.0,32129.125,0.2076097111071341,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,3999.03173828125,4384.0,32129.125,0.12446749602677477,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,7714.65771484375,8924.0,32129.125,0.24011415545377443,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,15151.78466796875,19966.0,32129.125,0.47159033020565455,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,3999.03173828125,5220.0,32129.125,0.12446749602677477,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,7715.28271484375,8918.0,32129.125,0.24013360820886812,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,15151.78466796875,19966.0,32129.125,0.47159033020565455,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6146.11181640625,31744.0,32129.125,0.19129409270891287,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,7715.28271484375,9914.0,32129.125,0.24013360820886812,,,,,6
+g7.2xlarge,facebook/opt-125m,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,15151.78466796875,19968.0,32129.125,0.47159033020565455,,,,,6
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,24078.873046875,27968.0,32129.125,0.7494406725011964,,,,,6
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",64,20907.63720703125,31794.0,32129.125,0.6507378338822253,128,warmup,31087.802734375,,5
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",32,19321.97314453125,31786.0,32129.125,0.601384978412305,64,warmup,31108.95654296875,128,4
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",64,17916.32470703125,18958.0,32129.125,0.557635002728249,128,measure,30338.841796875,,5
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",64,24061.5546875,27990.0,32129.125,0.7489016488155218,128,warmup,30339.529296875,,5
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",32,20898.79345703125,31796.0,32129.125,0.6504625773976493,64,warmup,30999.1171875,128,4
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",64,24203.73095703125,25676.0,32129.125,0.7533268010576463,128,warmup,31094.9111328125,,5
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",32,17907.82470703125,19364.0,32129.125,0.5573704452589745,64,measure,30367.71533203125,128,4
+g7.2xlarge,google-t5/t5-3b,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",32,24052.43408203125,28392.0,32129.125,0.748617775368338,64,warmup,30367.71533203125,128,4
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,2291.40576171875,3302.0,32129.125,0.07131864816482708,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,3443.46826171875,24566.0,32129.125,0.10717591162905152,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,5747.74951171875,31798.0,32129.125,0.17889530174627383,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,2889.56201171875,3142.0,32129.125,0.08993590742725642,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,4041.59326171875,4526.0,32129.125,0.12579219825372617,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,6347.34326171875,31792.0,32129.125,0.19755730234541868,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,5635.96923828125,7364.0,32129.125,0.17541620689269471,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,5635.96923828125,7364.0,32129.125,0.17541620689269471,,,,,6
+g7.2xlarge,google-t5/t5-base,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,7592.6611328125,8800.0,32129.125,0.23631708404173782,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 128}",128,805.15771484375,906.0,32129.125,0.025060057341858826,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 256}",128,1189.28076171875,4792.0,32129.125,0.03701565983258959,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 128, ""max_new_tokens"": 512}",128,1957.03271484375,22040.0,32129.125,0.060911484979555154,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 128}",128,1084.72119140625,1440.0,32129.125,0.03376130509020243,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 256}",128,1395.47021484375,1632.0,32129.125,0.043433184527862184,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 256, ""max_new_tokens"": 512}",128,2165.34521484375,10180.0,32129.125,0.06739508825228667,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 128}",128,3581.28369140625,4704.0,32129.125,0.11146533531200274,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 256}",128,3581.28369140625,4704.0,32129.125,0.11146533531200274,,,,,6
+g7.2xlarge,google-t5/t5-small,text_encdec,"{""encoder_seq_len"": 512, ""max_new_tokens"": 512}",128,3581.28369140625,4704.0,32129.125,0.11146533531200274,,,,,6
+g7.2xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 128}",128,263.20849609375,448.0,32129.125,0.00819220866095015,,,,,6
+g7.2xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 224}",128,768.45849609375,1290.0,32129.125,0.0239178158787004,,,,,6
+g7.2xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 256}",128,997.23193359375,1676.0,32129.125,0.03103825372131205,,,,,6
+g7.2xlarge,google/mobilenet_v2_1.0_224,vision_cls,"{""resolution"": 512}",128,3931.23193359375,6598.0,32129.125,0.12235726723319573,,,,,6
+g7.2xlarge,google/vit-large-patch16-224,vision_cls,{},128,1271.998046875,1536.0,32129.125,0.03959018637684655,,,,,6
+g7.2xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 128}",128,187.58056640625,264.0,32129.125,0.005838334109822474,,,,,6
+g7.2xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 224}",128,508.45556640625,670.0,32129.125,0.015825378574930066,,,,,6
+g7.2xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 256}",128,655.58056640625,912.0,32129.125,0.02040455712398797,,,,,6
+g7.2xlarge,microsoft/resnet-18,vision_cls,"{""resolution"": 512}",128,2527.58056640625,3504.0,32129.125,0.07866944918064996,,,,,6
+g7.2xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 128}",128,310.01123046875,472.0,32129.125,0.009648916068170236,,,,,6
+g7.2xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 224}",128,830.0107421875,1220.0,32129.125,0.02583359310866698,,,,,6
+g7.2xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 256}",128,1066.01123046875,1648.0,32129.125,0.0331789686295145,,,,,6
+g7.2xlarge,microsoft/resnet-50,vision_cls,"{""resolution"": 512}",128,4090.01123046875,6344.0,32129.125,0.12729917887489156,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,4293.5927734375,5100.0,32129.125,0.13363553391004268,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,8300.90625,9898.0,32129.125,0.25836079413927393,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,16309.908203125,19542.0,32129.125,0.5076362398018931,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,4293.5927734375,5102.0,32129.125,0.13363553391004268,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,8300.90625,9898.0,32129.125,0.25836079413927393,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,16309.908203125,19546.0,32129.125,0.5076362398018931,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,6156.07666015625,31698.0,32129.125,0.1916042425729381,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,8300.90625,9900.0,32129.125,0.25836079413927393,,,,,6
+g7.2xlarge,openai-community/gpt2,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,16309.908203125,19546.0,32129.125,0.5076362398018931,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,6973.31005859375,7642.0,32129.125,0.21704014841965819,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",128,11626.2021484375,14526.0,32129.125,0.36185866090151847,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",128,22515.2041015625,28302.0,32129.125,0.7007724020359254,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",128,10041.68505859375,31726.0,32129.125,0.3125415042766882,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",128,13117.81005859375,14528.0,32129.125,0.4082840742968802,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",128,22515.2041015625,28304.0,32129.125,0.7007724020359254,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",128,16201.18505859375,31798.0,32129.125,0.5042522962761591,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",128,19259.56005859375,31796.0,32129.125,0.5994424080516899,,,,,6
+g7.2xlarge,openai-community/gpt2-medium,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",128,25409.06005859375,31296.0,32129.125,0.7908419559696614,,,,,6
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 128}",128,22373.96728515625,31784.0,32129.125,0.6963764897163011,,,,,6
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 256}",64,17509.86767578125,31746.0,32129.125,0.5449842681922166,128,warmup,26589.10107421875,,5
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 128, ""seq_len"": 512}",32,15139.57568359375,17998.0,32129.125,0.47121033279287095,64,warmup,26542.4970703125,128,4
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 128}",64,17509.74267578125,31780.0,32129.125,0.5449803776411978,128,warmup,27431.61572265625,,5
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 256}",64,22357.6923828125,31764.0,32129.125,0.695869943013154,128,warmup,26589.10107421875,,5
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 256, ""seq_len"": 512}",32,17502.4228515625,31736.0,32129.125,0.5447525524446277,64,warmup,26542.4970703125,128,4
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 128}",64,27108.41650390625,31794.0,32129.125,0.8437334195657756,128,warmup,27431.61572265625,,5
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 256}",32,17502.32177734375,31798.0,32129.125,0.54474940656939,64,warmup,27728.7001953125,128,4
+g7.2xlarge,openai-community/gpt2-xl,decoder_llm,"{""max_new_tokens"": 512, ""seq_len"": 512}",32,22327.07763671875,31796.0,32129.125,0.6949170771603257,64,warmup,26542.4970703125,128,4

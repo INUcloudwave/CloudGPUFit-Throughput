@@ -1,0 +1,8 @@
+model,workload_type,params,g4dn.xlarge__best_batch,g4dn.xlarge__rps,g4dn.xlarge__p90_ms,g4dn.xlarge__rps_per_usd_h,g4dn.xlarge__vram,g6.xlarge__best_batch,g6.xlarge__rps,g6.xlarge__p90_ms,g6.xlarge__rps_per_usd_h,g6.xlarge__vram,best_instance_by_rps_per_usd_h
+Qwen/Qwen2-1.5B,decoder_llm,{},1,36.27711017361234,30.775520698989567,68.96789006390179,—,,,,,,g4dn.xlarge
+facebook/opt-125m,decoder_llm,{},16,609.6143627489339,26.811023200025375,1158.9626668230683,—,16,1293.1563024374036,12.620592000007491,1606.8045507423008,—,g6.xlarge
+facebook/opt-350m,decoder_llm,{},8,200.7622501419815,41.312963500240585,381.67728163874807,—,,,,,,g4dn.xlarge
+facebook/wav2vec2-base-960h,audio_encoder,{},16,475.93485157079897,33.634245199209545,904.8191094501881,—,,,,,처리량(C)을 잰 ok 배치가 없다,g4dn.xlarge
+google-t5/t5-small,text_encdec,{},64,1500.8699427059616,43.405365399121365,2853.3649100873795,—,,,,,,g4dn.xlarge
+microsoft/resnet-18,vision_cls,{},64,2371.6998346495284,27.610301500044443,4508.9350468622215,—,16,5057.593755079657,3.18505499993762,6284.286474999574,—,g6.xlarge
+microsoft/resnet-50,vision_cls,{},32,802.4463920618468,40.21965110050587,1525.5634830073134,—,,,,,,g4dn.xlarge

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "target_instance": "colab-t4",
+  "gpu_name": "Tesla T4",
+  "method": "measured_sustained_ratio",
+  "measurement_duration_s": 60.020654175000345,
+  "measurement_window_s": 5.0,
+  "pipelining_gain": {
+    "form": "table_by_batch",
+    "by_batch": {
+      "1": 1.4759408213675735,
+      "8": 0.9778061627932415,
+      "16": 0.9999960425981719,
+      "32": 1.000473949764658,
+      "64": 0.9995444224464386,
+      "128": 0.9959371758919958
+    },
+    "model_spread": {
+      "1": 0.0,
+      "8": 0.0,
+      "16": 0.0,
+      "32": 0.0,
+      "64": 0.0,
+      "128": 0.0
+    }
+  },
+  "throttle_ratio": {
+    "form": "table_by_batch",
+    "by_batch": {
+      "1": 1.1189115501988505,
+      "8": 0.9947955030380565,
+      "16": 0.9887534352421289,
+      "32": 0.9942252143875954,
+      "64": 0.9949179392026147,
+      "128": 0.9974431869545375
+    },
+    "model_spread": {
+      "1": 0.0,
+      "8": 0.0,
+      "16": 0.0,
+      "32": 0.0,
+      "64": 0.0,
+      "128": 0.0
+    }
+  },
+  "calibration_models": [
+    "microsoft/resnet-18",
+    "facebook/opt-125m"
+  ],
+  "calibration_rows": 6,
+  "holdout_models": [
+    "microsoft/resnet-50",
+    "facebook/opt-350m"
+  ],
+  "holdout_rows": 0,
+  "holdout_mape_before": null,
+  "holdout_mape_after": null,
+  "holdout_mpe_before": null,
+  "holdout_mpe_after": null,
+  "holdout_improved": null,
+  "holdout_per_batch": [],
+  "run_stage": "stage1",
+  "input_is_synthetic": false,
+  "excluded_rows": {
+    "duplicate": 0,
+    "oom": 0,
+    "measure_error": 0,
+    "prediction_error": 0,
+    "off_grid_params": 0,
+    "holdout_skipped_no_prediction": 6,
+    "holdout_skipped_no_coefficient": 0
+  },
+  "hypothesis_single_variable": {
+    "pipelining": {
+      "threshold": 0.1,
+      "note": "임계값 0.1 은 임의로 정한 값이다 (M3, §5.2) — 통계 검정 아님(트랩 F)",
+      "n_points": 0,
+      "verdict": "deferred",
+      "reason": "calibration 모델의 workload_type이 1종 — 아키텍처 축 질문 자체가 성립하지 않는다 (§5.3, 트랩 H)"
+    },
+    "throttle": {
+      "threshold": 0.1,
+      "note": "임계값 0.1 은 임의로 정한 값이다 (M3, §5.2) — 통계 검정 아님(트랩 F)",
+      "n_points": 0,
+      "verdict": "deferred",
+      "reason": "calibration 모델의 workload_type이 1종 — 아키텍처 축 질문 자체가 성립하지 않는다 (§5.3, 트랩 H)"
+    }
+  },
+  "interpolation_rule": "측정되지 않은 배치는 인접한 두 배치의 로그 선형 보간. 격자 밖은 가장 가까운 끝값으로 clamp (외삽 금지). calibrate.py는 이 규칙을 적용하지 않는다 — 문서로만 남긴다 (§4).",
+  "application": "sustained_rps = (batch_size / predicted_median_ms * 1000) * pipelining_gain * throttle_ratio",
+  "generated_at": "2026-09-29T07:02:16.850252+00:00",
+  "source_results": [
+    "results/colab-t4/microsoft--resnet-18.jsonl",
+    "results/colab-t4/microsoft--resnet-50.jsonl"
+  ],
+  "source_predictions": [
+    "results/predictions_g5.xlarge.json"
+  ]
+}

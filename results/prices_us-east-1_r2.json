@@ -1,0 +1,30 @@
+{
+  "g4dn.xlarge": {
+    "usd_per_hour": 0.526,
+    "region": "us-east-1"
+  },
+  "g5.xlarge": {
+    "usd_per_hour": 1.006,
+    "region": "us-east-1"
+  },
+  "g6.xlarge": {
+    "usd_per_hour": 0.8048,
+    "region": "us-east-1"
+  },
+  "g6e.xlarge": {
+    "usd_per_hour": 1.861,
+    "region": "us-east-1"
+  },
+  "gr6.4xlarge": {
+    "usd_per_hour": 1.5392,
+    "region": "us-east-1"
+  },
+  "g7.2xlarge": {
+    "usd_per_hour": 2.52,
+    "region": "us-east-1"
+  },
+  "g7e.2xlarge": {
+    "usd_per_hour": 3.3631,
+    "region": "us-east-1"
+  }
+}

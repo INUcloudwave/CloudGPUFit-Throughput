@@ -1,0 +1,8 @@
+{
+  "python": "3.11",
+  "torch": "2.6.0",
+  "torch_cuda_build": "cu124",
+  "transformers": "4.45.1",
+  "numpy": null,
+  "note": "D-11a 확정(2026-10-29): 예측기(eager_runtime median 모델) 담당 팀원의 측정 환경 Python 3.11.11 / torch 2.6.0+cu124 / CUDA 12.4 에 맞춘다. 직접 보정 계수 k=C/P 의 P 가 이 예측기에서 나오기 때문. python 은 패치 버전 차이로 --strict-env 가 막히지 않게 3.11 로 검사(기준 3.11.11). P90 계수 담당 팀원은 torch 2.13/2.14 + transformers 4.45.x — k 에는 P90 이 쓰이지 않아 pin 기준으로 삼지 않았다. numpy 는 미결정이라 null(검사 안 함). 보정 아티팩트는 이 pin과 일치하는 행으로만 만든다."
+}

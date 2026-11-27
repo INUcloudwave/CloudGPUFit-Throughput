@@ -1,0 +1,7 @@
+instance,model,workload_type,batch_size,pipelining_gain_A_to_B,throttle_ratio_B_to_C,A_to_C,host_enqueue_raw_ms_pred,kernel_sum_ms_pred,predicted_e2e_ms_pred,decline,clock_ratio,temp_max_c,throttle_flags,power_ratio
+g4dn.xlarge,google-t5/t5-small,text_encdec,1,0.999778810503519,1.0048998528226805,1.0046775795302207,,,,,1.0,39,,0.5687142857142857
+g4dn.xlarge,google-t5/t5-small,text_encdec,8,1.0068360994787338,0.9990363134597381,1.0058658250814163,,,,False,1.0,38,,0.8192857142857143
+g4dn.xlarge,google-t5/t5-small,text_encdec,16,1.0081679584815177,0.9992216979248049,1.0073832992672862,,,,False,0.9716981132075472,43,sw_power_cap,1.0392857142857144
+g4dn.xlarge,google-t5/t5-small,text_encdec,32,1.0086545409598473,0.9987471285702637,1.007390826503005,,,,False,0.8207547169811321,45,sw_power_cap,1.0411428571428571
+g4dn.xlarge,google-t5/t5-small,text_encdec,64,1.007855332058005,0.9982575864150885,1.0060992312358017,,,,False,0.7452830188679245,45,sw_power_cap,1.023
+g4dn.xlarge,google-t5/t5-small,text_encdec,128,1.002232935454245,0.9995525349048063,1.0017844711983759,,,,False,0.7169811320754716,45,sw_power_cap,1.03

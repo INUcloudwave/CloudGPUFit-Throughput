@@ -1,0 +1,783 @@
+{
+  "target": "g7e.2xlarge",
+  "predictor_source": {
+    "eager_runtime_root": "/sessions/rcw-01lp6d2d5tdr8tgpuhtarsrx/mnt/cloudwave/CloudGPUFit/orchestrator/eager_runtime",
+    "commit": "c153bb220e6d60b389d7a6bb494331257536156f",
+    "dirty": false,
+    "branch": "codex/vram-native-inference-20261103",
+    "predictor_version": "eager_v6_first_token_structural",
+    "first_token_calibration_file": "first_token_calibration.json",
+    "first_token_calibration_exists": false
+  },
+  "predictor_version": "eager_v6_first_token_structural",
+  "entries": [
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 1,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 1,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 811.6559677560388,
+        "raw_predicted_median_ms": 811.6559677560388,
+        "predicted_p90_ms": 885.059854545794,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 1.2320490943529565,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 811.6501750631279,
+          "prefill_ms": 3.5899529137016377,
+          "decode_ms": 808.0602221494263,
+          "h2d_ms": 0.0025148715800257762,
+          "d2h_ms": 0.00032672433091402564,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 885.059854545794,
+          "prefill_phase": {
+            "scheduled_ms": 3.5899529137016377,
+            "kernel_sum_ms": 2.6978999999999997,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.5034905270775452
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.1644435292351085,
+              "kernel_sum_ms": 2.2540999999999998,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.2222235458700417
+            },
+            "512": {
+              "scheduled_ms": 3.177808201851378,
+              "kernel_sum_ms": 2.2321,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.235640221103474
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    },
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 8,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 8,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 839.8925627514968,
+        "raw_predicted_median_ms": 839.8925627514968,
+        "predicted_p90_ms": 919.5106201287504,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 9.525027789020916,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 839.8862603143797,
+          "prefill_ms": 4.006868941380306,
+          "decode_ms": 835.8793913729994,
+          "h2d_ms": 0.002773194984069448,
+          "d2h_ms": 0.0005781451330411624,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 919.5106201287504,
+          "prefill_phase": {
+            "scheduled_ms": 4.006868941380306,
+            "kernel_sum_ms": 3.3627000000000002,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.7168205887156445
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.277492698899532,
+              "kernel_sum_ms": 2.4814000000000003,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.332198976895003
+            },
+            "512": {
+              "scheduled_ms": 3.2789007955797733,
+              "kernel_sum_ms": 2.6025,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.3336125525506666
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    },
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 16,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 16,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 844.2825159691133,
+        "raw_predicted_median_ms": 844.2825159691133,
+        "predicted_p90_ms": 942.2892320163485,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 18.951002416098042,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 844.2756309671893,
+          "prefill_ms": 4.4219725888103,
+          "decode_ms": 839.853658378379,
+          "h2d_ms": 0.00306842173154793,
+          "d2h_ms": 0.0008654831926150329,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 942.2892320163485,
+          "prefill_phase": {
+            "scheduled_ms": 4.4219725888103,
+            "kernel_sum_ms": 4.055700000000001,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.8374272577801332
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.2493039617101,
+              "kernel_sum_ms": 2.4194000000000004,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.3053060033740955
+            },
+            "512": {
+              "scheduled_ms": 3.38306838618577,
+              "kernel_sum_ms": 2.8899999999999997,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.439590911991719
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    },
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 32,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 32,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 885.041590774603,
+        "raw_predicted_median_ms": 885.041590774603,
+        "predicted_p90_ms": 1068.7943670968943,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 36.15649290785654,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 885.0335406430647,
+          "prefill_ms": 6.361943019937434,
+          "decode_ms": 878.6715976231272,
+          "h2d_ms": 0.003658875226504893,
+          "d2h_ms": 0.001440159311762774,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 1068.7943670968943,
+          "prefill_phase": {
+            "scheduled_ms": 6.361943019937434,
+            "kernel_sum_ms": 6.172700000000001,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.9368891886316444
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.377463783609173,
+              "kernel_sum_ms": 2.649,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.4309528284712312
+            },
+            "512": {
+              "scheduled_ms": 3.583998901604253,
+              "kernel_sum_ms": 3.3265,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.6357279910941944
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    },
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 64,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 64,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 1005.0894600815841,
+        "raw_predicted_median_ms": 1005.0894600815841,
+        "predicted_p90_ms": 1405.7352222823233,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 63.67592392701547,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 1005.0790796908177,
+          "prefill_ms": 11.635141185623379,
+          "decode_ms": 993.4439385051943,
+          "h2d_ms": 0.00483978221641882,
+          "d2h_ms": 0.002589511550058256,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 1405.7352222823233,
+          "prefill_phase": {
+            "scheduled_ms": 11.635141185623379,
+            "kernel_sum_ms": 11.4734,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.9017629494726342
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.390070475903928,
+              "kernel_sum_ms": 2.8864,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.4374848386348447
+            },
+            "512": {
+              "scheduled_ms": 4.919382545858599,
+              "kernel_sum_ms": 4.795000000000001,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.8962260296066287
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    },
+    {
+      "model": "facebook/opt-125m",
+      "workload_type": "decoder_llm",
+      "batch_size": 128,
+      "params": {
+        "max_new_tokens": 256,
+        "seq_len": 128
+      },
+      "prediction": {
+        "status": "ok",
+        "target_instance": "g7e.2xlarge",
+        "engine_mode": "eager",
+        "mode": "generate",
+        "prediction_scope": "generate_request_e2e",
+        "generation_coverage": "prefill_and_decode",
+        "decode_included": true,
+        "max_new_tokens_applied": true,
+        "architecture_validation_status": "validated",
+        "validation_scope": "architecture_signature",
+        "architecture_signature": {
+          "features": {
+            "model_type": "opt",
+            "encoder_decoder": false,
+            "attention": "mha",
+            "activation": "relu",
+            "moe": false,
+            "local_or_sparse_attention": false,
+            "lm_head_tied": true,
+            "attention_bias": true,
+            "mlp_bias": true,
+            "rope_scaling": null,
+            "opt_pre_layernorm": true,
+            "opt_projection": false
+          },
+          "reasons": []
+        },
+        "attention_implementation": "eager",
+        "batch_size": 128,
+        "seq_len": 128,
+        "max_new_tokens": 256,
+        "predicted_median_ms": 1349.0969374068588,
+        "raw_predicted_median_ms": 1349.0969374068588,
+        "predicted_p90_ms": 2229.261980000834,
+        "p90_status": "diagnostic_uncalibrated",
+        "predicted_throughput_rps": 94.87828224266283,
+        "official_estimate": "predicted_median_ms",
+        "breakdown": {
+          "device_resident_ms": 1349.0818964976359,
+          "prefill_ms": 20.24449147791177,
+          "decode_ms": 1328.837405019724,
+          "h2d_ms": 0.0072015961962466745,
+          "d2h_ms": 0.00488821602664922,
+          "final_sync_ms": 0.0029510969999932968,
+          "decode_steps": 255,
+          "first_decode_cache_length": 128,
+          "last_decode_cache_length": 382,
+          "cache_anchors_used": [
+            128,
+            512
+          ],
+          "p90_request_e2e_calculated_ms": 2229.261980000834,
+          "prefill_phase": {
+            "scheduled_ms": 20.24449147791177,
+            "kernel_sum_ms": 20.103500000000004,
+            "routed_nodes": 278,
+            "predicted_framework_host_ms": 1.8986075520259487
+          },
+          "decode_anchor_phases": {
+            "128": {
+              "scheduled_ms": 3.6057499369449295,
+              "kernel_sum_ms": 3.4271,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.6386410583140418
+            },
+            "512": {
+              "scheduled_ms": 8.459803656318917,
+              "kernel_sum_ms": 8.3479,
+              "routed_nodes": 258,
+              "predicted_framework_host_ms": 1.7920878958586173
+            }
+          }
+        },
+        "graph_extraction": {
+          "method": "torch.export(strict=False) on meta/FakeTensor, use_cache=True",
+          "wrapper": "model.forward",
+          "graph_breaks": 0,
+          "lm_head_module": "lm_head",
+          "num_logits_to_keep_applied": false,
+          "lm_head_linear_nodes": {
+            "prefill": 1,
+            "decode@128": 1,
+            "decode@512": 1
+          },
+          "prefill_graph_nodes": 759,
+          "decode_graph_nodes": {
+            "128": 757,
+            "512": 757
+          },
+          "attempts": [
+            {
+              "wrapper": "model.forward",
+              "stage": "prefill",
+              "status": "ok"
+            }
+          ]
+        },
+        "compiled_compatibility_adaptations": [],
+        "runtime_versions": {
+          "torch": "2.6.0+cpu",
+          "transformers": "4.45.1"
+        },
+        "warnings": [
+          "Generate P90 is a diagnostic value from the existing per-operation P90 models (Generate host time uses the median host model); its 90% coverage has not been validated."
+        ],
+        "instance_type": "g7e.2xlarge",
+        "model": "facebook/opt-125m",
+        "workload_type": "decoder_llm",
+        "dtype": "fp16",
+        "model_config_source": "model_config_snapshot",
+        "profile_provenance": {
+          "status": "measured",
+          "gpu_base_target": "g7e.2xlarge",
+          "source": "full_target_artifacts"
+        }
+      },
+      "mode": "generate",
+      "max_new_tokens": 256
+    }
+  ]
+}

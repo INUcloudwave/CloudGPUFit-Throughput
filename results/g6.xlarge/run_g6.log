@@ -1,0 +1,885 @@
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 19)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 27)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 13)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 84C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 5)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=microsoft/resnet-18 workload_type=vision_cls batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 45, 'power_draw_w': 27.89, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 0.26, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 63s temp 45->59C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=398.10573474591695
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=3175.5900559828033
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=5010.4321064425985
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=4635.430892484956
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=4550.467142622029
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=3899.503768128756
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=398.892962990309
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=3183.238082963032
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=5011.673628178705
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=4581.817072601771
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=4447.757312472419
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=3876.7637496969674
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=398.21166095226374
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=3170.6489461444717
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=5097.160741238979
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=4588.101920852166
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=4491.864762398473
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=3906.066842390346
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1935, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 77, 'power_draw_w': 68.52, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/microsoft--resnet-18.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T070005Z-e18469)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 4)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 17)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 26)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 12)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 3)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=microsoft/resnet-50 workload_type=vision_cls batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 75, 'power_draw_w': 33.89, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 75s temp 75->77C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=166.8625682844111
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=1344.413836315736
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=1764.6707758550092
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=1446.4642804278687
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=1341.1523321182422
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=1217.7082235706307
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=167.31512648791664
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=1346.9795288153032
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=1798.408283568609
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=1448.1392854382393
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=1337.4228455743062
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=1213.629691677271
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=167.1101914100268
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=1352.7340624072342
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=1755.514612876218
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=1462.7601743954256
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=1347.9465935773876
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=1212.401358053271
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1935, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 82, 'power_draw_w': 69.42, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.02, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/microsoft--resnet-50.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T073429Z-862f9a)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 14)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 20)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 29)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 9)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 5)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 9)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=facebook/opt-125m workload_type=decoder_llm batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 79, 'power_draw_w': 35.06, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.02, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 128s temp 78->78C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=133.6577013441696
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=1100.4604726029445
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=1328.9842215969759
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=1141.530705338826
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=1083.8521705586165
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=1032.3912949783203
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=134.27897578103176
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=1099.9206373762738
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=1262.9967792497173
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=1120.9941065862643
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=1072.6760509620883
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=1030.5204521719195
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=131.3521329709438
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=1089.4798541227415
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=1295.2396209329345
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=1179.7553435170782
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=1088.5640016073148
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=1020.4293919580252
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1935, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 70.37, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 0.99, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/facebook--opt-125m.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T080747Z-0e4ccc)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 16)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 5)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 14)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 18)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 7)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=facebook/opt-350m workload_type=decoder_llm batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 34.82, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 0.99, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 90s temp 77->79C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=69.13431286224518
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=384.81726132393123
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=361.26418579228255
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=368.69537790496577
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=340.01972045506335
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=330.52771896941545
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=69.0503381402805
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=398.0971779864503
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=357.6604585312424
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=364.2356483328796
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=326.7301843117307
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=328.2050625440719
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=69.06474489751537
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=397.63717271880574
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=358.08441770935366
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=366.1168756941288
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=339.5905041538419
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=333.1923121277934
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1995, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 66.94, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/facebook--opt-350m.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T084511Z-81e41e)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+Starting from v4.46, the `logits` model output will have the same type as the model (except at train time, where it will always be FP32)
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (burn-in window 7)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 84C >= slowdown threshold 83C (burn-in window 14)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 13)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 20)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: 트랩 D: throttle_ratio=1.0518 > 1.05 - the burst window may not have been fully warmed up
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 9)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 15)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 17)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 7)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 14)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=Qwen/Qwen2-1.5B workload_type=decoder_llm batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 34.76, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 145s temp 70->78C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=46.3992422838839
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=112.34408299103508
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=118.53459766099473
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=115.98314114750703
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=103.87936073127597
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=96.81558690127028
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=46.51543646220598
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=116.4458270671137
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=112.68714151489692
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=115.4210345964964
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=106.06204686132261
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=96.45051830310763
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=46.51991404608971
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=113.47125388024861
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=118.68558563195259
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=116.33585552294116
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=103.86202023653722
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=96.81896436503115
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2025, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 64.11, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/Qwen--Qwen2-1.5B.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T092407Z-c54390)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 3)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 5)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 19)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 12)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 15)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 14)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-t5/t5-small workload_type=text_encdec batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 34.88, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 97s temp 78->63C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=69.54751751209898
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=539.1785031947793
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=1084.1091043303286
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=2159.7182321233026
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=2751.49008329791
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=2428.95465425483
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=69.6069758882633
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=540.9623903716158
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=1077.5902472128257
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=2145.484382468201
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=2842.7739433279576
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=2460.9150676927184
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=69.66614300323937
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=539.8447443472812
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=1077.4295807406838
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=2164.158651573913
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=2852.171116671434
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=2421.5843461785817
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1935, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 81, 'power_draw_w': 71.82, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.06, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/google-t5--t5-small.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T101248Z-94a1e2)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 1)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 9)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 12)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 7)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 5)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: 트랩 D: throttle_ratio=1.0708 > 1.05 - the burst window may not have been fully warmed up
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 79, 'power_draw_w': 35.16, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.06, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 214s temp 79->81C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=181.26517392594843
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=1499.6331917384446
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=2944.775484745719
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=3254.1772376545514
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=2863.133501006934
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=2899.817357366966
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=180.3498422560849
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=1509.6164996237535
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=2943.9777967913046
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=3260.8234909662506
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=2892.1715543443042
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=2850.09192241825
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=181.1156629808308
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=1505.3806192516258
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=2947.3561546758892
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=3290.157395116574
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=2965.0777212242147
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=2883.8931525424937
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1890, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 71.9, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/google-bert--bert-base-uncased__seq_len-64.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T104429Z-11eb89)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 84C >= slowdown threshold 83C (burn-in window 1)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 17)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 17)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 5)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 13)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 78C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 14)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 35.05, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 139s temp 78->78C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=183.32350899913797
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=1461.4384311319773
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=1630.3925171072567
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=1445.3581909461325
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=1378.8893946621959
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=1406.8204510162461
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=182.50451396688888
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=1462.5020539162767
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=1611.7589221462918
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=1465.498556289908
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=1446.3156953516636
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=1418.3372217289916
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=183.70731220810927
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=1463.3841118258579
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=1621.4197195181227
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=1464.9845606059998
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=1441.6800837008689
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=1414.488028355438
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1920, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 71.16, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/google-bert--bert-base-uncased__seq_len-128.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T112037Z-19ebcf)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 3)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 84C >= slowdown threshold 83C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 4)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 11)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 10)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 19)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 77C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 12)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 14)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 10)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 34.66, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 64s temp 77->80C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=185.3545846050896
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=814.5831849741548
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=728.2786861820947
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=706.9158752296437
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=700.6980921073468
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=671.2514726236138
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=183.3936839457073
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=818.0744238835039
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=728.7010907025117
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=707.9194868962259
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=702.8502637324038
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=665.6488682469724
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=185.18213118361317
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=803.0326625555992
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=719.2851553454352
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=713.5607361987966
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=693.4377489711451
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=671.2041945597207
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1935, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 81, 'power_draw_w': 65.61, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.02, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/google-bert--bert-base-uncased__seq_len-256.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T115552Z-bd2f90)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+We strongly recommend passing in an `attention_mask` since your input_ids may be padded. See https://huggingface.co/docs/transformers/troubleshooting#incorrect-output-when-padding-tokens-arent-masked.
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 1)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 2)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=google-bert/bert-base-uncased workload_type=text_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 79, 'power_draw_w': 35.18, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.02, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 61s temp 79->81C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=187.27153206445738
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=348.0811316059701
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=343.594385692517
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=337.7781411856189
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=324.3063822663346
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=321.4363104190835
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=185.62187085881436
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=351.5798285632903
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=346.74552439893586
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=339.76036768661305
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=326.6279651343996
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=323.1870871452768
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=187.4197907736304
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=348.15877080608857
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=343.85761767998144
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=337.9564552253247
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=325.02695736417195
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=322.03801111252204
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1980, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 80, 'power_draw_w': 68.24, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.0, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/google-bert--bert-base-uncased__seq_len-512.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T123948Z-5dc94d)
+경고: thermal_guard_cli_unverified: 장치가 shutdown 임계값을 보고하지 않아 --thermal-guard-c 85 를 검증하지 못했다(참고: fallback_table 값 87℃). GPU 자체의 하드웨어 보호는 별개로 동작한다
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (burn-in window 0)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:531: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (burn-in window 5)
+  result = harness.burn_in(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 16)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 7)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 75C >= slowdown threshold - 8C = 75C (sustained window 15)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 23)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 80C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 76C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 6)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 79C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 3)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 81C >= slowdown threshold - 8C = 75C (sustained window 1)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_warm_zone: 82C >= slowdown threshold - 8C = 75C (sustained window 0)
+  sustained = harness.measure_sustained(
+/home/ec2-user/throughput/measure/run_measure.py:867: UserWarning: thermal_slowdown_zone: 83C >= slowdown threshold 83C (sustained window 8)
+  sustained = harness.measure_sustained(
+예상 소요: 약 31~88분 (warm 모드, 조건 18개 = 배치 6 × 반복 3; 예열 60~240초 + 조건당 빌드·A·웜업 + 지속 측정, 평형 판정 연장 범위)
+model=facebook/wav2vec2-base-960h workload_type=audio_encoder batch_sizes=[1, 8, 16, 32, 64, 128]
+env_before: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 2040, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 78, 'power_draw_w': 34.75, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.24, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+thermal guard=85.0C (source=cli)
+burn-in: batch=128 79s temp 78->76C passed=True timed_out=False
+[1/18] repeat=0 batch_size=1 status=ok throughput_rps_steady=154.05636015969748
+[2/18] repeat=0 batch_size=8 status=ok throughput_rps_steady=839.4792571993761
+[3/18] repeat=0 batch_size=16 status=ok throughput_rps_steady=855.7316750486332
+[4/18] repeat=0 batch_size=32 status=ok throughput_rps_steady=817.0513458677731
+[5/18] repeat=0 batch_size=64 status=ok throughput_rps_steady=806.9240905707487
+[6/18] repeat=0 batch_size=128 status=ok throughput_rps_steady=778.6749415269801
+[7/18] repeat=1 batch_size=1 status=ok throughput_rps_steady=153.8965597508752
+[8/18] repeat=1 batch_size=8 status=ok throughput_rps_steady=836.1677786913941
+[9/18] repeat=1 batch_size=16 status=ok throughput_rps_steady=843.5630245616275
+[10/18] repeat=1 batch_size=32 status=ok throughput_rps_steady=804.2143650036187
+[11/18] repeat=1 batch_size=64 status=ok throughput_rps_steady=816.584450086252
+[12/18] repeat=1 batch_size=128 status=ok throughput_rps_steady=777.3219664714821
+[13/18] repeat=2 batch_size=1 status=ok throughput_rps_steady=153.8127411397238
+[14/18] repeat=2 batch_size=8 status=ok throughput_rps_steady=844.4549466553825
+[15/18] repeat=2 batch_size=16 status=ok throughput_rps_steady=858.4537996744576
+[16/18] repeat=2 batch_size=32 status=ok throughput_rps_steady=825.0449914324602
+[17/18] repeat=2 batch_size=64 status=ok throughput_rps_steady=826.8136053519511
+[18/18] repeat=2 batch_size=128 status=ok throughput_rps_steady=795.2692853019785
+env_after: {'torch_version': '2.6.0+cu124', 'cuda_version': '12.4', 'cudnn_version': 90100, 'driver_version': '595.112.07', 'gpu_name': 'NVIDIA L4', 'gpu_count': 1, 'gpu_memory_total_mb': 23034, 'sm_clock_mhz': 1920, 'mem_clock_mhz': 6251, 'gpu_temperature_c': 79, 'power_draw_w': 71.47, 'power_limit_w': 72.0, 'instance_type': 'g6.xlarge', 'hostname': 'ip-172-31-36-193.ec2.internal', 'cpu_model': 'AMD EPYC 7R13 Processor', 'cpu_count': 4, 'loadavg_1m': 1.01, 'gpu_slowdown_temp_c': 83, 'gpu_max_operating_temp_c': 85, 'gpu_shutdown_temp_c': 87, 'gpu_target_temp_c': None, 'temp_thresholds_source': 'fallback_table', 'temp_thresholds_origin': {'gpu_slowdown_temp_c': 'fallback_table', 'gpu_max_operating_temp_c': 'fallback_table', 'gpu_shutdown_temp_c': 'fallback_table'}, 'python_version': '3.11.18', 'transformers_version': '4.45.1', 'numpy_version': '2.4.6', 'harness_git_commit': '2787ceb14373d0181287e067a5b9907cc6daca74', 'harness_git_dirty': False, 'gpu_uuid': 'GPU-7f03e6a9-7560-52e3-63dd-694bd2d2e58c', 'gpu_serial': '1793524008019', 'vbios_version': '95.04.65.00.37', 'pci_bus_id': '00000000:31:00.0', 'power_limit_default_w': 72.0, 'power_limit_enforced_w': 72.0, 'persistence_mode': 'Enabled', 'compute_mode': 'Default', 'ecc_mode_current': 'Enabled', 'clocks_applications_gr_mhz': None, 'clocks_max_sm_mhz': 2040, 'driver_cuda_version': '13.2', 'os_kernel': '6.12.113-138.209.amzn2023.x86_64', 'os_name': 'Amazon Linux 2023.12.20261102', 'ec2_instance_id': 'i-06b26faea752adeb1', 'ec2_ami_id': 'ami-0bf3112438c932114', 'ec2_region': 'us-east-1', 'ec2_az': 'us-east-1d'}
+완료: results/g6.xlarge/facebook--wav2vec2-base-960h.jsonl
+요약: ok=18 dry_run=0 error=0 (run_id=20261110T131010Z-ecaf79)
+예상 소요: 약 344~941분 (warm 모드, 모델 11개 × 배치 6개 × 반복 3; 예열 첫 모델 60~240초·이후 60초 근처 + 조건당 빌드·A·웜업·지속 측정, 평형 판정 연장 범위)
+[1/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model microsoft/resnet-18 --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/microsoft--resnet-18.jsonl --strict-env --thermal-guard-c 85.0
+[2/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model microsoft/resnet-50 --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/microsoft--resnet-50.jsonl --strict-env --thermal-guard-c 85.0
+[3/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model facebook/opt-125m --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/facebook--opt-125m.jsonl --strict-env --thermal-guard-c 85.0
+[4/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model facebook/opt-350m --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/facebook--opt-350m.jsonl --strict-env --thermal-guard-c 85.0
+[5/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model Qwen/Qwen2-1.5B --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/Qwen--Qwen2-1.5B.jsonl --strict-env --thermal-guard-c 85.0
+[6/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-t5/t5-small --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/google-t5--t5-small.jsonl --strict-env --thermal-guard-c 85.0
+[7/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/google-bert--bert-base-uncased__seq_len-64.jsonl --param seq_len=64 --strict-env --thermal-guard-c 85.0
+[8/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/google-bert--bert-base-uncased__seq_len-128.jsonl --param seq_len=128 --strict-env --thermal-guard-c 85.0
+[9/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/google-bert--bert-base-uncased__seq_len-256.jsonl --param seq_len=256 --strict-env --thermal-guard-c 85.0
+[10/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model google-bert/bert-base-uncased --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/google-bert--bert-base-uncased__seq_len-512.jsonl --param seq_len=512 --strict-env --thermal-guard-c 85.0
+[11/11] $ /home/ec2-user/throughput/.venv/bin/python -m measure.run_measure --model facebook/wav2vec2-base-960h --batch-sizes 1,8,16,32,64,128 --iters 50 --warmup 20 --sustained-duration 60.0 --sustained-window 5.0 --sustained-warmup 10.0 --repeats 3 --batch-order asc --single-warmup-s 5.0 --cold-window-s 5.0 --cooldown-max-wait-s 120.0 --thermal-mode warm --burn-in-min-s 60.0 --burn-in-max-s 600.0 --sustained-max-s 240.0 --out results/g6.xlarge/facebook--wav2vec2-base-960h.jsonl --strict-env --thermal-guard-c 85.0
+완료: 전부 성공
